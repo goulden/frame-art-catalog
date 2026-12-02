@@ -9630,8 +9630,11 @@
    "license": "CC BY-SA 4.0",
    "thumb": "thumbs/cc-43.jpg",
    "image_url": "https://upload.wikimedia.org/wikipedia/commons/e/e1/NUM-100_Damien-Berrard.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
-   "content_id": "MY_F0478",
-   "cropped": true
+   "content_id": "MY_F1107",
+   "cropped": true,
+   "replaces": [
+    "MY_F0478"
+   ]
   },
   {
    "id": "cc-44",
@@ -9644,8 +9647,11 @@
    "license": "CC BY-SA 4.0",
    "thumb": "thumbs/cc-44.jpg",
    "image_url": "https://upload.wikimedia.org/wikipedia/commons/a/a2/Orest_Zaborskiy%2C_Accident.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
-   "content_id": "MY_F0451",
-   "cropped": true
+   "content_id": "MY_F1108",
+   "cropped": true,
+   "replaces": [
+    "MY_F0451"
+   ]
   },
   {
    "id": "cc-45",
@@ -9658,8 +9664,11 @@
    "license": "CC BY-SA 4.0",
    "thumb": "thumbs/cc-45.jpg",
    "image_url": "https://upload.wikimedia.org/wikipedia/commons/5/50/Orest_Zaborskiy%2C_Broken_Mirrors.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
-   "content_id": "MY_F0435",
-   "cropped": true
+   "content_id": "MY_F1109",
+   "cropped": true,
+   "replaces": [
+    "MY_F0435"
+   ]
   },
   {
    "id": "cc-47",
@@ -9672,8 +9681,11 @@
    "license": "CC BY-SA 4.0",
    "thumb": "thumbs/cc-47.jpg",
    "image_url": "https://upload.wikimedia.org/wikipedia/commons/5/53/Red_line_16.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
-   "content_id": "MY_F0460",
-   "cropped": true
+   "content_id": "MY_F1110",
+   "cropped": true,
+   "replaces": [
+    "MY_F0460"
+   ]
   },
   {
    "id": "cc-48",
@@ -9686,8 +9698,11 @@
    "license": "CC BY-SA 4.0",
    "thumb": "thumbs/cc-48.jpg",
    "image_url": "https://upload.wikimedia.org/wikipedia/commons/1/1f/Red_line_21.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
-   "content_id": "MY_F0398",
-   "cropped": true
+   "content_id": "MY_F1111",
+   "cropped": true,
+   "replaces": [
+    "MY_F0398"
+   ]
   },
   {
    "id": "cc-49",
