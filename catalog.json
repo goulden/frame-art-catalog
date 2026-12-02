@@ -4559,8 +4559,11 @@
    "license": "CC0 (Cleveland Museum of Art Open Access)",
    "thumb": "thumbs/cma-106958.jpg",
    "image_url": "https://openaccess-cdn.clevelandart.org/1924.963/1924.963_print.jpg",
-   "content_id": "MY_F0548",
-   "cropped": true
+   "content_id": "MY_F0813",
+   "cropped": true,
+   "replaces": [
+    "MY_F0548"
+   ]
   },
   {
    "id": "nga-71238",
@@ -4573,8 +4576,11 @@
    "license": "CC0 (National Gallery of Art Open Access)",
    "thumb": "thumbs/nga-71238.jpg",
    "image_url": "https://api.nga.gov/iiif/634157b6-d0fd-4a63-b93b-0dc1eb6c03d3/full/!3840,3840/0/default.jpg",
-   "content_id": "MY_F0597",
-   "cropped": true
+   "content_id": "MY_F0814",
+   "cropped": true,
+   "replaces": [
+    "MY_F0597"
+   ]
   },
   {
    "id": "nga-52624",
@@ -4587,11 +4593,12 @@
    "license": "CC0 (National Gallery of Art Open Access)",
    "thumb": "thumbs/nga-52624.jpg",
    "image_url": "https://api.nga.gov/iiif/ed0b70d3-a43b-4a00-89ac-657b7e396689/full/!3840,3840/0/default.jpg",
-   "content_id": "MY_F0137",
+   "content_id": "MY_F0815",
    "cropped": true,
    "edged": true,
    "replaces": [
-    "MY_F0094"
+    "MY_F0094",
+    "MY_F0137"
    ]
   },
   {
@@ -4605,8 +4612,11 @@
    "license": "CC0 (Cleveland Museum of Art Open Access)",
    "thumb": "thumbs/cma-124082.jpg",
    "image_url": "https://openaccess-cdn.clevelandart.org/1944.84/1944.84_print.jpg",
-   "content_id": "MY_F0545",
-   "cropped": true
+   "content_id": "MY_F0816",
+   "cropped": true,
+   "replaces": [
+    "MY_F0545"
+   ]
   },
   {
    "id": "nga-46557",
@@ -4619,8 +4629,11 @@
    "license": "CC0 (National Gallery of Art Open Access)",
    "thumb": "thumbs/nga-46557.jpg",
    "image_url": "https://api.nga.gov/iiif/acc96e3f-6b67-443a-b2af-6d6ba7d1b664/full/!3840,3840/0/default.jpg",
-   "content_id": "MY_F0552",
-   "cropped": true
+   "content_id": "MY_F0817",
+   "cropped": true,
+   "replaces": [
+    "MY_F0552"
+   ]
   },
   {
    "id": "nga-61253",
@@ -4633,8 +4646,11 @@
    "license": "CC0 (National Gallery of Art Open Access)",
    "thumb": "thumbs/nga-61253.jpg",
    "image_url": "https://api.nga.gov/iiif/95f1ff73-c4e9-45d4-ae3a-79837c4926d8/full/!3840,3840/0/default.jpg",
-   "content_id": "MY_F0598",
-   "cropped": true
+   "content_id": "MY_F0818",
+   "cropped": true,
+   "replaces": [
+    "MY_F0598"
+   ]
   },
   {
    "id": "nga-42941",
@@ -4647,8 +4663,11 @@
    "license": "CC0 (National Gallery of Art Open Access)",
    "thumb": "thumbs/nga-42941.jpg",
    "image_url": "https://api.nga.gov/iiif/92bf6016-0d0e-4739-999f-cc7e2bafcbaf/full/!3840,3840/0/default.jpg",
-   "content_id": "MY_F0573",
-   "cropped": true
+   "content_id": "MY_F0819",
+   "cropped": true,
+   "replaces": [
+    "MY_F0573"
+   ]
   },
   {
    "id": "cma-101471",
@@ -4661,8 +4680,11 @@
    "license": "CC0 (Cleveland Museum of Art Open Access)",
    "thumb": "thumbs/cma-101471.jpg",
    "image_url": "https://openaccess-cdn.clevelandart.org/1920.262/1920.262_print.jpg",
-   "content_id": "MY_F0594",
-   "cropped": true
+   "content_id": "MY_F0820",
+   "cropped": true,
+   "replaces": [
+    "MY_F0594"
+   ]
   },
   {
    "id": "cma-109973",
@@ -4675,11 +4697,12 @@
    "license": "CC0 (Cleveland Museum of Art Open Access)",
    "thumb": "thumbs/cma-109973.jpg",
    "image_url": "https://openaccess-cdn.clevelandart.org/1928.580/1928.580_print.jpg",
-   "content_id": "MY_F0138",
+   "content_id": "MY_F0821",
    "cropped": true,
    "replaces": [
     "MY_F0036",
-    "MY_F0070"
+    "MY_F0070",
+    "MY_F0138"
    ],
    "edged": true
   },
@@ -4694,8 +4717,11 @@
    "license": "CC0 (Cleveland Museum of Art Open Access)",
    "thumb": "thumbs/cma-135185.jpg",
    "image_url": "https://openaccess-cdn.clevelandart.org/1958.21/1958.21_print.jpg",
-   "content_id": "MY_F0575",
-   "cropped": true
+   "content_id": "MY_F0822",
+   "cropped": true,
+   "replaces": [
+    "MY_F0575"
+   ]
   },
   {
    "id": "nga-176886",
@@ -4708,8 +4734,11 @@
    "license": "CC0 (National Gallery of Art Open Access)",
    "thumb": "thumbs/nga-176886.jpg",
    "image_url": "https://api.nga.gov/iiif/f7b63edb-7c72-4afa-832d-1fe89820da2e/full/!3840,3840/0/default.jpg",
-   "content_id": "MY_F0558",
-   "cropped": true
+   "content_id": "MY_F0823",
+   "cropped": true,
+   "replaces": [
+    "MY_F0558"
+   ]
   },
   {
    "id": "cma-150508",
@@ -4722,8 +4751,11 @@
    "license": "CC0 (Cleveland Museum of Art Open Access)",
    "thumb": "thumbs/cma-150508.jpg",
    "image_url": "https://openaccess-cdn.clevelandart.org/1981.64/1981.64_print.jpg",
-   "content_id": "MY_F0550",
-   "cropped": true
+   "content_id": "MY_F0824",
+   "cropped": true,
+   "replaces": [
+    "MY_F0550"
+   ]
   },
   {
    "id": "nga-150903",
@@ -4736,8 +4768,11 @@
    "license": "CC0 (National Gallery of Art Open Access)",
    "thumb": "thumbs/nga-150903.jpg",
    "image_url": "https://api.nga.gov/iiif/9a2be20f-86b5-45d7-8095-8cbc43015767/full/!3840,3840/0/default.jpg",
-   "content_id": "MY_F0547",
-   "cropped": true
+   "content_id": "MY_F0825",
+   "cropped": true,
+   "replaces": [
+    "MY_F0547"
+   ]
   },
   {
    "id": "nga-176904",
@@ -4750,8 +4785,11 @@
    "license": "CC0 (National Gallery of Art Open Access)",
    "thumb": "thumbs/nga-176904.jpg",
    "image_url": "https://api.nga.gov/iiif/655778ad-36d6-42b8-875c-7a04994f2eeb/full/!3840,3840/0/default.jpg",
-   "content_id": "MY_F0563",
-   "cropped": true
+   "content_id": "MY_F0826",
+   "cropped": true,
+   "replaces": [
+    "MY_F0563"
+   ]
   },
   {
    "id": "cma-92936",
@@ -4764,11 +4802,12 @@
    "license": "CC0 (Cleveland Museum of Art Open Access)",
    "thumb": "thumbs/cma-92936.jpg",
    "image_url": "https://openaccess-cdn.clevelandart.org/1922.1132/1922.1132_print.jpg",
-   "content_id": "MY_F0139",
+   "content_id": "MY_F0827",
    "cropped": true,
    "replaces": [
     "MY_F0033",
-    "MY_F0071"
+    "MY_F0071",
+    "MY_F0139"
    ],
    "edged": true
   },
