@@ -14809,9 +14809,12 @@
    "license": "CC0",
    "thumb": "thumbs/si-1929.6.31.jpg",
    "image_url": "https://ids.si.edu/ids/download?id=SAAM-1929.6.31_1.jpg",
-   "content_id": "MY_F0678",
+   "content_id": "MY_F1402",
    "set": "fig",
-   "cropped": true
+   "cropped": true,
+   "replaces": [
+    "MY_F0678"
+   ]
   },
   {
    "id": "si-1956.11.36",
@@ -14824,9 +14827,12 @@
    "license": "CC0",
    "thumb": "thumbs/si-1956.11.36.jpg",
    "image_url": "https://ids.si.edu/ids/download?id=SAAM-1956.11.36_1.jpg",
-   "content_id": "MY_F0663",
+   "content_id": "MY_F1403",
    "set": "fig",
-   "cropped": true
+   "cropped": true,
+   "replaces": [
+    "MY_F0663"
+   ]
   },
   {
    "id": "si-1978.65.1",
@@ -14839,9 +14845,12 @@
    "license": "CC0",
    "thumb": "thumbs/si-1978.65.1.jpg",
    "image_url": "https://ids.si.edu/ids/download?id=SAAM-1978.65.1_1.jpg",
-   "content_id": "MY_F0690",
+   "content_id": "MY_F1404",
    "set": "fig",
-   "cropped": true
+   "cropped": true,
+   "replaces": [
+    "MY_F0690"
+   ]
   },
   {
    "id": "si-1993.8",
@@ -14854,9 +14863,12 @@
    "license": "CC0",
    "thumb": "thumbs/si-1993.8.jpg",
    "image_url": "https://ids.si.edu/ids/download?id=SAAM-1993.8_1.jpg",
-   "content_id": "MY_F0710",
+   "content_id": "MY_F1405",
    "set": "fig",
-   "cropped": true
+   "cropped": true,
+   "replaces": [
+    "MY_F0710"
+   ]
   },
   {
    "id": "si-1993.50",
@@ -14869,9 +14881,12 @@
    "license": "CC0",
    "thumb": "thumbs/si-1993.50.jpg",
    "image_url": "https://ids.si.edu/ids/download?id=SAAM-1993.50_1.jpg",
-   "content_id": "MY_F0686",
+   "content_id": "MY_F1406",
    "set": "fig",
-   "cropped": true
+   "cropped": true,
+   "replaces": [
+    "MY_F0686"
+   ]
   },
   {
    "id": "si-1979.5.4",
@@ -14884,9 +14899,12 @@
    "license": "CC0",
    "thumb": "thumbs/si-1979.5.4.jpg",
    "image_url": "https://ids.si.edu/ids/download?id=SAAM-1979.5.4_1.jpg",
-   "content_id": "MY_F0662",
+   "content_id": "MY_F1407",
    "set": "fig",
-   "cropped": true
+   "cropped": true,
+   "replaces": [
+    "MY_F0662"
+   ]
   },
   {
    "id": "si-1956.11.22",
@@ -14899,9 +14917,12 @@
    "license": "CC0",
    "thumb": "thumbs/si-1956.11.22.jpg",
    "image_url": "https://ids.si.edu/ids/download?id=SAAM-1956.11.22_1.jpg",
-   "content_id": "MY_F0649",
+   "content_id": "MY_F1408",
    "set": "fig",
-   "cropped": true
+   "cropped": true,
+   "replaces": [
+    "MY_F0649"
+   ]
   }
  ]
 }
