@@ -11382,8 +11382,11 @@
    "license": "CC BY-SA 4.0",
    "thumb": "thumbs/cc-590.jpg",
    "image_url": "https://upload.wikimedia.org/wikipedia/commons/6/6e/My_Blue_Narrative.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
-   "content_id": "MY_F0400",
-   "cropped": true
+   "content_id": "MY_F1210",
+   "cropped": true,
+   "replaces": [
+    "MY_F0400"
+   ]
   },
   {
    "id": "cc-605",
@@ -11396,8 +11399,11 @@
    "license": "CC BY-SA 4.0",
    "thumb": "thumbs/cc-605.jpg",
    "image_url": "https://upload.wikimedia.org/wikipedia/commons/4/4e/Oranges_and_half_a_vase_by_Christopher_Willard.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
-   "content_id": "MY_F0436",
-   "cropped": true
+   "content_id": "MY_F1211",
+   "cropped": true,
+   "replaces": [
+    "MY_F0436"
+   ]
   },
   {
    "id": "cc-612",
@@ -11410,8 +11416,11 @@
    "license": "CC BY-SA 4.0",
    "thumb": "thumbs/cc-612.jpg",
    "image_url": "https://upload.wikimedia.org/wikipedia/commons/9/92/Pintura_de_una_joven_artista_local.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
-   "content_id": "MY_F0437",
-   "cropped": true
+   "content_id": "MY_F1212",
+   "cropped": true,
+   "replaces": [
+    "MY_F0437"
+   ]
   },
   {
    "id": "cc-614",
@@ -11424,8 +11433,11 @@
    "license": "CC BY 2.0",
    "thumb": "thumbs/cc-614.jpg",
    "image_url": "https://upload.wikimedia.org/wikipedia/commons/6/69/Playing_with_colours_and_waves_%2835944068885%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
-   "content_id": "MY_F0411",
-   "cropped": true
+   "content_id": "MY_F1213",
+   "cropped": true,
+   "replaces": [
+    "MY_F0411"
+   ]
   },
   {
    "id": "cc-637",
@@ -11438,8 +11450,11 @@
    "license": "CC BY-SA 2.0",
    "thumb": "thumbs/cc-637.jpg",
    "image_url": "https://upload.wikimedia.org/wikipedia/commons/3/33/Rust_and_Old_Paint_-_Flickr_-_Art_by_MarkAC.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
-   "content_id": "MY_F0462",
-   "cropped": true
+   "content_id": "MY_F1214",
+   "cropped": true,
+   "replaces": [
+    "MY_F0462"
+   ]
   },
   {
    "id": "cc-643",
@@ -11452,8 +11467,11 @@
    "license": "CC BY 4.0",
    "thumb": "thumbs/cc-643.jpg",
    "image_url": "https://upload.wikimedia.org/wikipedia/commons/6/68/Santorini_by_Iuliia_Kotenko_2024.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
-   "content_id": "MY_F0454",
-   "cropped": true
+   "content_id": "MY_F1215",
+   "cropped": true,
+   "replaces": [
+    "MY_F0454"
+   ]
   },
   {
    "id": "cc-666",
@@ -11466,8 +11484,11 @@
    "license": "CC BY-SA 4.0",
    "thumb": "thumbs/cc-666.jpg",
    "image_url": "https://upload.wikimedia.org/wikipedia/commons/7/7e/Survol.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
-   "content_id": "MY_F0385",
-   "cropped": true
+   "content_id": "MY_F1216",
+   "cropped": true,
+   "replaces": [
+    "MY_F0385"
+   ]
   },
   {
    "id": "cc-694",
@@ -11480,8 +11501,11 @@
    "license": "CC BY-SA 4.0",
    "thumb": "thumbs/cc-694.jpg",
    "image_url": "https://upload.wikimedia.org/wikipedia/commons/d/d1/Tjasa_Iris%2C_Paradise_Path_in_the_Garden%2C_acrylic_on_canvas%2C_120_x_210cm%2C_2018.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
-   "content_id": "MY_F0506",
-   "cropped": true
+   "content_id": "MY_F1217",
+   "cropped": true,
+   "replaces": [
+    "MY_F0506"
+   ]
   },
   {
    "id": "cc-695",
@@ -11494,8 +11518,11 @@
    "license": "CC BY-SA 4.0",
    "thumb": "thumbs/cc-695.jpg",
    "image_url": "https://upload.wikimedia.org/wikipedia/commons/d/d9/Tja%C5%A1a_Iris_%2C_%27Flowers_at_Night%27%2C_acrylic_on_canvas%2C_120_x_160_cm%2C_2018.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
-   "content_id": "MY_F0524",
-   "cropped": true
+   "content_id": "MY_F1218",
+   "cropped": true,
+   "replaces": [
+    "MY_F0524"
+   ]
   },
   {
    "id": "cc-701",
@@ -11508,8 +11535,11 @@
    "license": "CC BY-SA 2.0",
    "thumb": "thumbs/cc-701.jpg",
    "image_url": "https://upload.wikimedia.org/wikipedia/commons/2/20/Tranquil_Decay_-_Flickr_-_Art_by_MarkAC.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
-   "content_id": "MY_F0510",
-   "cropped": true
+   "content_id": "MY_F1219",
+   "cropped": true,
+   "replaces": [
+    "MY_F0510"
+   ]
   },
   {
    "id": "cc-702",
