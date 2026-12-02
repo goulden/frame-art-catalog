@@ -6276,8 +6276,11 @@
    "license": "Public domain",
    "thumb": "thumbs/wc-86.jpg",
    "image_url": "https://upload.wikimedia.org/wikipedia/commons/8/8f/Alfred_Sisley_014.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
-   "content_id": "MY_F0185",
-   "cropped": true
+   "content_id": "MY_F0912",
+   "cropped": true,
+   "replaces": [
+    "MY_F0185"
+   ]
   },
   {
    "id": "wc-108",
@@ -6290,8 +6293,11 @@
    "license": "Public domain",
    "thumb": "thumbs/wc-108.jpg",
    "image_url": "https://upload.wikimedia.org/wikipedia/commons/1/18/Alfred_Sisley_027.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
-   "content_id": "MY_F0214",
-   "cropped": true
+   "content_id": "MY_F0913",
+   "cropped": true,
+   "replaces": [
+    "MY_F0214"
+   ]
   },
   {
    "id": "wc-109",
@@ -6304,8 +6310,11 @@
    "license": "Public domain",
    "thumb": "thumbs/wc-109.jpg",
    "image_url": "https://upload.wikimedia.org/wikipedia/commons/b/bc/Alfred_Sisley_028.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
-   "content_id": "MY_F0219",
-   "cropped": true
+   "content_id": "MY_F0914",
+   "cropped": true,
+   "replaces": [
+    "MY_F0219"
+   ]
   },
   {
    "id": "wc-110",
@@ -6318,8 +6327,11 @@
    "license": "Public domain",
    "thumb": "thumbs/wc-110.jpg",
    "image_url": "https://upload.wikimedia.org/wikipedia/commons/8/8b/Alfred_Sisley_069.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
-   "content_id": "MY_F0196",
-   "cropped": true
+   "content_id": "MY_F0915",
+   "cropped": true,
+   "replaces": [
+    "MY_F0196"
+   ]
   },
   {
    "id": "wc-111",
@@ -6332,8 +6344,11 @@
    "license": "Public domain",
    "thumb": "thumbs/wc-111.jpg",
    "image_url": "https://upload.wikimedia.org/wikipedia/commons/b/bc/An_der_W%C3%BCmme_von_August_Haake.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
-   "content_id": "MY_F0216",
-   "cropped": true
+   "content_id": "MY_F0916",
+   "cropped": true,
+   "replaces": [
+    "MY_F0216"
+   ]
   },
   {
    "id": "wc-145",
@@ -6346,8 +6361,11 @@
    "license": "Public domain",
    "thumb": "thumbs/wc-145.jpg",
    "image_url": "https://upload.wikimedia.org/wikipedia/commons/9/92/Thomas_Hill_-_Indians_at_Campfire%2C_Yosemite_Valley_%28c.1885%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
-   "content_id": "MY_F0178",
-   "cropped": true
+   "content_id": "MY_F0917",
+   "cropped": true,
+   "replaces": [
+    "MY_F0178"
+   ]
   },
   {
    "id": "wc-146",
@@ -6360,8 +6378,11 @@
    "license": "Public domain",
    "thumb": "thumbs/wc-146.jpg",
    "image_url": "https://upload.wikimedia.org/wikipedia/commons/b/b3/Thomas_Hill_-_Yosemite_%281887%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
-   "content_id": "MY_F0213",
-   "cropped": true
+   "content_id": "MY_F0918",
+   "cropped": true,
+   "replaces": [
+    "MY_F0213"
+   ]
   },
   {
    "id": "wc-98",
@@ -6374,8 +6395,11 @@
    "license": "Public domain",
    "thumb": "thumbs/wc-98.jpg",
    "image_url": "https://upload.wikimedia.org/wikipedia/commons/c/c5/Albert_August_Zimmermann_Rotwild_in_einer_weiten_Gebirgslandschaft.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
-   "content_id": "MY_F0194",
-   "cropped": true
+   "content_id": "MY_F0919",
+   "cropped": true,
+   "replaces": [
+    "MY_F0194"
+   ]
   },
   {
    "id": "wc-97",
@@ -6388,8 +6412,11 @@
    "license": "Public domain",
    "thumb": "thumbs/wc-97.jpg",
    "image_url": "https://upload.wikimedia.org/wikipedia/commons/2/24/August_Ahlborn_-_Blick_auf_den_Golf_von_Neapel_%281830%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
-   "content_id": "MY_F0205",
-   "cropped": true
+   "content_id": "MY_F0920",
+   "cropped": true,
+   "replaces": [
+    "MY_F0205"
+   ]
   },
   {
    "id": "wc-117",
