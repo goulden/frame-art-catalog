@@ -9834,8 +9834,11 @@
    "license": "CC BY-SA 3.0",
    "thumb": "thumbs/cc-61.jpg",
    "image_url": "https://upload.wikimedia.org/wikipedia/commons/2/2d/Vytvarny-moment-3.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
-   "content_id": "MY_F0455",
-   "cropped": true
+   "content_id": "MY_F1119",
+   "cropped": true,
+   "replaces": [
+    "MY_F0455"
+   ]
   },
   {
    "id": "cc-62",
@@ -9848,8 +9851,11 @@
    "license": "CC BY-SA 4.0",
    "thumb": "thumbs/cc-62.jpg",
    "image_url": "https://upload.wikimedia.org/wikipedia/commons/8/8d/%C3%93leo_sobre_tela_2005.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
-   "content_id": "MY_F0494",
-   "cropped": true
+   "content_id": "MY_F1120",
+   "cropped": true,
+   "replaces": [
+    "MY_F0494"
+   ]
   },
   {
    "id": "cc-70",
@@ -9862,8 +9868,11 @@
    "license": "CC0",
    "thumb": "thumbs/cc-70.jpg",
    "image_url": "https://upload.wikimedia.org/wikipedia/commons/4/48/3200x2400-texture-pd2001.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
-   "content_id": "MY_F0512",
-   "cropped": true
+   "content_id": "MY_F1121",
+   "cropped": true,
+   "replaces": [
+    "MY_F0512"
+   ]
   },
   {
    "id": "cc-71",
@@ -9876,8 +9885,11 @@
    "license": "CC0",
    "thumb": "thumbs/cc-71.jpg",
    "image_url": "https://upload.wikimedia.org/wikipedia/commons/9/92/3200x2400-texture-pd2002.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
-   "content_id": "MY_F0466",
-   "cropped": true
+   "content_id": "MY_F1122",
+   "cropped": true,
+   "replaces": [
+    "MY_F0466"
+   ]
   },
   {
    "id": "cc-72",
