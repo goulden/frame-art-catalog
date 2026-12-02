@@ -10004,8 +10004,11 @@
    "license": "CC BY-SA 4.0",
    "thumb": "thumbs/cc-93.jpg",
    "image_url": "https://upload.wikimedia.org/wikipedia/commons/5/54/Algen_Abstrakt.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
-   "content_id": "MY_F0414",
-   "cropped": true
+   "content_id": "MY_F1129",
+   "cropped": true,
+   "replaces": [
+    "MY_F0414"
+   ]
   },
   {
    "id": "cc-97",
@@ -10018,8 +10021,11 @@
    "license": "CC BY-SA 4.0",
    "thumb": "thumbs/cc-97.jpg",
    "image_url": "https://upload.wikimedia.org/wikipedia/commons/d/d7/An_Cala_%28The_Harbour%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
-   "content_id": "MY_F0407",
-   "cropped": true
+   "content_id": "MY_F1130",
+   "cropped": true,
+   "replaces": [
+    "MY_F0407"
+   ]
   },
   {
    "id": "cc-100",
@@ -10032,8 +10038,11 @@
    "license": "CC BY-SA 4.0",
    "thumb": "thumbs/cc-100.jpg",
    "image_url": "https://upload.wikimedia.org/wikipedia/commons/c/c5/Autumn_leaves_100.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
-   "content_id": "MY_F0536",
-   "cropped": true
+   "content_id": "MY_F1131",
+   "cropped": true,
+   "replaces": [
+    "MY_F0536"
+   ]
   },
   {
    "id": "cc-102",
@@ -10046,8 +10055,11 @@
    "license": "CC BY-SA 4.0",
    "thumb": "thumbs/cc-102.jpg",
    "image_url": "https://upload.wikimedia.org/wikipedia/commons/c/c2/Barito_0116.JPG?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
-   "content_id": "MY_F0446",
-   "cropped": true
+   "content_id": "MY_F1132",
+   "cropped": true,
+   "replaces": [
+    "MY_F0446"
+   ]
   },
   {
    "id": "cc-103",
@@ -10060,8 +10072,11 @@
    "license": "CC BY-SA 4.0",
    "thumb": "thumbs/cc-103.jpg",
    "image_url": "https://upload.wikimedia.org/wikipedia/commons/b/b9/Barito_0138.JPG?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
-   "content_id": "MY_F0416",
-   "cropped": true
+   "content_id": "MY_F1133",
+   "cropped": true,
+   "replaces": [
+    "MY_F0416"
+   ]
   },
   {
    "id": "cc-105",
@@ -10074,8 +10089,11 @@
    "license": "Public domain",
    "thumb": "thumbs/cc-105.jpg",
    "image_url": "https://upload.wikimedia.org/wikipedia/commons/6/60/Bas_relief_blue.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
-   "content_id": "MY_F0474",
-   "cropped": true
+   "content_id": "MY_F1134",
+   "cropped": true,
+   "replaces": [
+    "MY_F0474"
+   ]
   },
   {
    "id": "cc-122",
@@ -10088,8 +10106,11 @@
    "license": "CC BY-SA 4.0",
    "thumb": "thumbs/cc-122.jpg",
    "image_url": "https://upload.wikimedia.org/wikipedia/commons/4/43/Carle_Hessay_-_There_Shall_Be_Sound_%281974%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
-   "content_id": "MY_F0421",
-   "cropped": true
+   "content_id": "MY_F1135",
+   "cropped": true,
+   "replaces": [
+    "MY_F0421"
+   ]
   },
   {
    "id": "cc-125",
@@ -10102,8 +10123,11 @@
    "license": "CC BY-SA 4.0",
    "thumb": "thumbs/cc-125.jpg",
    "image_url": "https://upload.wikimedia.org/wikipedia/commons/a/a0/Celso_Renato.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
-   "content_id": "MY_F0499",
-   "cropped": true
+   "content_id": "MY_F1136",
+   "cropped": true,
+   "replaces": [
+    "MY_F0499"
+   ]
   },
   {
    "id": "cc-127",
@@ -10116,8 +10140,11 @@
    "license": "CC BY-SA 4.0",
    "thumb": "thumbs/cc-127.jpg",
    "image_url": "https://upload.wikimedia.org/wikipedia/commons/8/82/Close-up_of_colorful%2C_textured_abstract_painting_with_vivid_hues.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
-   "content_id": "MY_F0419",
-   "cropped": true
+   "content_id": "MY_F1137",
+   "cropped": true,
+   "replaces": [
+    "MY_F0419"
+   ]
   },
   {
    "id": "cc-129",
@@ -10130,8 +10157,11 @@
    "license": "CC BY 2.0",
    "thumb": "thumbs/cc-129.jpg",
    "image_url": "https://upload.wikimedia.org/wikipedia/commons/4/40/Cobalt_texture.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
-   "content_id": "MY_F0429",
-   "cropped": true
+   "content_id": "MY_F1138",
+   "cropped": true,
+   "replaces": [
+    "MY_F0429"
+   ]
   },
   {
    "id": "cc-130",
@@ -10144,9 +10174,12 @@
    "license": "Public domain",
    "thumb": "thumbs/cc-130.jpg",
    "image_url": "https://upload.wikimedia.org/wikipedia/commons/d/d9/Colour_design_in_water.jpeg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
-   "content_id": "MY_F0464",
+   "content_id": "MY_F1139",
    "cropped": true,
-   "year_approx": true
+   "year_approx": true,
+   "replaces": [
+    "MY_F0464"
+   ]
   },
   {
    "id": "cc-133",
@@ -10159,8 +10192,11 @@
    "license": "CC BY 2.0",
    "thumb": "thumbs/cc-133.jpg",
    "image_url": "https://upload.wikimedia.org/wikipedia/commons/3/34/Concentric-eccentric_-_Flickr_-_Stiller_Beobachter.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
-   "content_id": "MY_F0468",
-   "cropped": true
+   "content_id": "MY_F1140",
+   "cropped": true,
+   "replaces": [
+    "MY_F0468"
+   ]
   },
   {
    "id": "cc-135",
@@ -10173,8 +10209,11 @@
    "license": "CC BY 2.0",
    "thumb": "thumbs/cc-135.jpg",
    "image_url": "https://upload.wikimedia.org/wikipedia/commons/4/4d/Couleur_de_la_mer_%283012949749%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
-   "content_id": "MY_F0405",
-   "cropped": true
+   "content_id": "MY_F1141",
+   "cropped": true,
+   "replaces": [
+    "MY_F0405"
+   ]
   },
   {
    "id": "cc-137",
@@ -10187,8 +10226,11 @@
    "license": "CC BY-SA 4.0",
    "thumb": "thumbs/cc-137.jpg",
    "image_url": "https://upload.wikimedia.org/wikipedia/commons/5/59/Disturbed_time_.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
-   "content_id": "MY_F0470",
-   "cropped": true
+   "content_id": "MY_F1142",
+   "cropped": true,
+   "replaces": [
+    "MY_F0470"
+   ]
   },
   {
    "id": "cc-144",
@@ -10201,8 +10243,11 @@
    "license": "CC BY-SA 4.0",
    "thumb": "thumbs/cc-144.jpg",
    "image_url": "https://upload.wikimedia.org/wikipedia/commons/5/58/EYE_OF_COLOURS_-_ART_BY_ADRIKA_RAHUT.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
-   "content_id": "MY_F0417",
-   "cropped": true
+   "content_id": "MY_F1143",
+   "cropped": true,
+   "replaces": [
+    "MY_F0417"
+   ]
   },
   {
    "id": "cc-148",
