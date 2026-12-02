@@ -6777,8 +6777,11 @@
    "license": "CC0",
    "thumb": "thumbs/si-1965.12.jpg",
    "image_url": "https://ids.si.edu/ids/download?id=SAAM-1965.12_2-000001.jpg",
-   "content_id": "MY_F0376",
-   "cropped": true
+   "content_id": "MY_F0941",
+   "cropped": true,
+   "replaces": [
+    "MY_F0376"
+   ]
   },
   {
    "id": "si-1975.43",
@@ -6791,8 +6794,11 @@
    "license": "CC0",
    "thumb": "thumbs/si-1975.43.jpg",
    "image_url": "https://ids.si.edu/ids/download?id=SAAM-1975.43_1.jpg",
-   "content_id": "MY_F0314",
-   "cropped": true
+   "content_id": "MY_F0942",
+   "cropped": true,
+   "replaces": [
+    "MY_F0314"
+   ]
   },
   {
    "id": "si-1983.95.80",
@@ -6805,9 +6811,12 @@
    "license": "CC0",
    "thumb": "thumbs/si-1983.95.80.jpg",
    "image_url": "https://ids.si.edu/ids/download?id=SAAM-1983.95.80_1.jpg",
-   "content_id": "MY_F0279",
+   "content_id": "MY_F0943",
    "cropped": true,
-   "year_approx": true
+   "year_approx": true,
+   "replaces": [
+    "MY_F0279"
+   ]
   },
   {
    "id": "si-1982.112",
@@ -6820,8 +6829,11 @@
    "license": "CC0",
    "thumb": "thumbs/si-1982.112.jpg",
    "image_url": "https://ids.si.edu/ids/download?id=SAAM-1982.112_2.jpg",
-   "content_id": "MY_F0281",
-   "cropped": true
+   "content_id": "MY_F0944",
+   "cropped": true,
+   "replaces": [
+    "MY_F0281"
+   ]
   },
   {
    "id": "si-1970.183",
@@ -6834,8 +6846,11 @@
    "license": "CC0",
    "thumb": "thumbs/si-1970.183.jpg",
    "image_url": "https://ids.si.edu/ids/download?id=SAAM-1970.183_1.jpg",
-   "content_id": "MY_F0252",
-   "cropped": true
+   "content_id": "MY_F0945",
+   "cropped": true,
+   "replaces": [
+    "MY_F0252"
+   ]
   },
   {
    "id": "si-1987.67",
@@ -6848,8 +6863,11 @@
    "license": "CC0",
    "thumb": "thumbs/si-1987.67.jpg",
    "image_url": "https://ids.si.edu/ids/download?id=SAAM-1987.67_1.jpg",
-   "content_id": "MY_F0338",
-   "cropped": true
+   "content_id": "MY_F0946",
+   "cropped": true,
+   "replaces": [
+    "MY_F0338"
+   ]
   },
   {
    "id": "si-1983.95.145",
@@ -6862,8 +6880,11 @@
    "license": "CC0",
    "thumb": "thumbs/si-1983.95.145.jpg",
    "image_url": "https://ids.si.edu/ids/download?id=SAAM-1983.95.145_1.jpg",
-   "content_id": "MY_F0324",
-   "cropped": true
+   "content_id": "MY_F0947",
+   "cropped": true,
+   "replaces": [
+    "MY_F0324"
+   ]
   },
   {
    "id": "si-1983.95.74",
@@ -6876,8 +6897,11 @@
    "license": "CC0",
    "thumb": "thumbs/si-1983.95.74.jpg",
    "image_url": "https://ids.si.edu/ids/download?id=SAAM-1983.95.74_1.jpg",
-   "content_id": "MY_F0259",
-   "cropped": true
+   "content_id": "MY_F0948",
+   "cropped": true,
+   "replaces": [
+    "MY_F0259"
+   ]
   },
   {
    "id": "si-1929.6.134",
@@ -6890,9 +6914,12 @@
    "license": "CC0",
    "thumb": "thumbs/si-1929.6.134.jpg",
    "image_url": "https://ids.si.edu/ids/download?id=SAAM-1929.6.134_1.jpg",
-   "content_id": "MY_F0322",
+   "content_id": "MY_F0949",
    "cropped": true,
-   "year_approx": true
+   "year_approx": true,
+   "replaces": [
+    "MY_F0322"
+   ]
   },
   {
    "id": "si-1977.1.2",
@@ -6905,8 +6932,11 @@
    "license": "CC0",
    "thumb": "thumbs/si-1977.1.2.jpg",
    "image_url": "https://ids.si.edu/ids/download?id=SAAM-1977.1.2_1.jpg",
-   "content_id": "MY_F0303",
-   "cropped": true
+   "content_id": "MY_F0950",
+   "cropped": true,
+   "replaces": [
+    "MY_F0303"
+   ]
   },
   {
    "id": "si-1968.64.1",
@@ -6919,8 +6949,11 @@
    "license": "CC0",
    "thumb": "thumbs/si-1968.64.1.jpg",
    "image_url": "https://ids.si.edu/ids/download?id=SAAM-1968.64.1_1.jpg",
-   "content_id": "MY_F0245",
-   "cropped": true
+   "content_id": "MY_F0951",
+   "cropped": true,
+   "replaces": [
+    "MY_F0245"
+   ]
   },
   {
    "id": "si-1983.95.173",
@@ -6933,8 +6966,11 @@
    "license": "CC0",
    "thumb": "thumbs/si-1983.95.173.jpg",
    "image_url": "https://ids.si.edu/ids/download?id=SAAM-1983.95.173_2.jpg",
-   "content_id": "MY_F0274",
-   "cropped": true
+   "content_id": "MY_F0952",
+   "cropped": true,
+   "replaces": [
+    "MY_F0274"
+   ]
   },
   {
    "id": "si-1929.6.59",
@@ -6947,8 +6983,11 @@
    "license": "CC0",
    "thumb": "thumbs/si-1929.6.59.jpg",
    "image_url": "https://ids.si.edu/ids/download?id=SAAM-1929.6.59_1.jpg",
-   "content_id": "MY_F0272",
-   "cropped": true
+   "content_id": "MY_F0953",
+   "cropped": true,
+   "replaces": [
+    "MY_F0272"
+   ]
   },
   {
    "id": "si-1983.95.160",
@@ -6961,8 +7000,11 @@
    "license": "CC0",
    "thumb": "thumbs/si-1983.95.160.jpg",
    "image_url": "https://ids.si.edu/ids/download?id=SAAM-1983.95.160_1-000001.jpg",
-   "content_id": "MY_F0374",
-   "cropped": true
+   "content_id": "MY_F0954",
+   "cropped": true,
+   "replaces": [
+    "MY_F0374"
+   ]
   },
   {
    "id": "si-1983.95.156",
@@ -6975,8 +7017,11 @@
    "license": "CC0",
    "thumb": "thumbs/si-1983.95.156.jpg",
    "image_url": "https://ids.si.edu/ids/download?id=SAAM-1983.95.156_1.jpg",
-   "content_id": "MY_F0296",
-   "cropped": true
+   "content_id": "MY_F0955",
+   "cropped": true,
+   "replaces": [
+    "MY_F0296"
+   ]
   },
   {
    "id": "si-1962.13.43",
