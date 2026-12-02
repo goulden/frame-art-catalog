@@ -5955,8 +5955,11 @@
    "license": "CC BY-SA 4.0",
    "thumb": "thumbs/wc-52.jpg",
    "image_url": "https://upload.wikimedia.org/wikipedia/commons/1/1c/Caril%C3%B3.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
-   "content_id": "MY_F0165",
-   "cropped": true
+   "content_id": "MY_F0894",
+   "cropped": true,
+   "replaces": [
+    "MY_F0165"
+   ]
   },
   {
    "id": "wc-61",
@@ -5969,8 +5972,11 @@
    "license": "CC BY-SA 4.0",
    "thumb": "thumbs/wc-61.jpg",
    "image_url": "https://upload.wikimedia.org/wikipedia/commons/3/36/COCON_65_X_85_cm.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
-   "content_id": "MY_F0168",
-   "cropped": true
+   "content_id": "MY_F0895",
+   "cropped": true,
+   "replaces": [
+    "MY_F0168"
+   ]
   },
   {
    "id": "wc-62",
@@ -5983,8 +5989,11 @@
    "license": "CC BY-SA 3.0",
    "thumb": "thumbs/wc-62.jpg",
    "image_url": "https://upload.wikimedia.org/wikipedia/commons/c/c7/Corbeta_%27Mar%C3%ADa%27_de_Bilbao_llegando_a_la_Habana.JPG?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
-   "content_id": "MY_F0170",
-   "cropped": true
+   "content_id": "MY_F0896",
+   "cropped": true,
+   "replaces": [
+    "MY_F0170"
+   ]
   },
   {
    "id": "wc-65",
@@ -5997,8 +6006,11 @@
    "license": "CC BY-SA 4.0",
    "thumb": "thumbs/wc-65.jpg",
    "image_url": "https://upload.wikimedia.org/wikipedia/commons/4/40/Eiland_Grumbach.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
-   "content_id": "MY_F0171",
-   "cropped": true
+   "content_id": "MY_F0897",
+   "cropped": true,
+   "replaces": [
+    "MY_F0171"
+   ]
   },
   {
    "id": "wc-68",
@@ -6011,8 +6023,11 @@
    "license": "CC BY-SA 4.0",
    "thumb": "thumbs/wc-68.jpg",
    "image_url": "https://upload.wikimedia.org/wikipedia/commons/7/70/Fusi%C3%B3n_Grecia.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
-   "content_id": "MY_F0208",
-   "cropped": true
+   "content_id": "MY_F0898",
+   "cropped": true,
+   "replaces": [
+    "MY_F0208"
+   ]
   },
   {
    "id": "wc-69",
@@ -6025,8 +6040,11 @@
    "license": "CC BY-SA 3.0",
    "thumb": "thumbs/wc-69.jpg",
    "image_url": "https://upload.wikimedia.org/wikipedia/commons/6/68/Gran_canaria_ii.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
-   "content_id": "MY_F0220",
-   "cropped": true
+   "content_id": "MY_F0899",
+   "cropped": true,
+   "replaces": [
+    "MY_F0220"
+   ]
   },
   {
    "id": "wc-73",
@@ -6039,8 +6057,11 @@
    "license": "CC BY-SA 4.0",
    "thumb": "thumbs/wc-73.jpg",
    "image_url": "https://upload.wikimedia.org/wikipedia/commons/3/3b/Helmut_Georg%2C_Pipelines_1978-79.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
-   "content_id": "MY_F0211",
-   "cropped": true
+   "content_id": "MY_F0900",
+   "cropped": true,
+   "replaces": [
+    "MY_F0211"
+   ]
   },
   {
    "id": "wc-74",
@@ -6053,8 +6074,11 @@
    "license": "CC BY-SA 4.0",
    "thumb": "thumbs/wc-74.jpg",
    "image_url": "https://upload.wikimedia.org/wikipedia/commons/a/aa/75.050_-_Broken_Wheels.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
-   "content_id": "MY_F0198",
-   "cropped": true
+   "content_id": "MY_F0901",
+   "cropped": true,
+   "replaces": [
+    "MY_F0198"
+   ]
   },
   {
    "id": "wc-78",
@@ -6067,8 +6091,11 @@
    "license": "CC BY-SA 4.0",
    "thumb": "thumbs/wc-78.jpg",
    "image_url": "https://upload.wikimedia.org/wikipedia/commons/2/23/Komposition_der_Hoffnung%2C_2024%2C_Acryl_auf_Leinwand%2C_130_x_250_cm.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
-   "content_id": "MY_F0202",
-   "cropped": true
+   "content_id": "MY_F0902",
+   "cropped": true,
+   "replaces": [
+    "MY_F0202"
+   ]
   },
   {
    "id": "wc-99",
@@ -6081,8 +6108,11 @@
    "license": "Public domain",
    "thumb": "thumbs/wc-99.jpg",
    "image_url": "https://upload.wikimedia.org/wikipedia/commons/f/ff/Albert_Bierstadt_-_Rocky_Mountain_Landscape_-_Google_Art_Project.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
-   "content_id": "MY_F0195",
-   "cropped": true
+   "content_id": "MY_F0903",
+   "cropped": true,
+   "replaces": [
+    "MY_F0195"
+   ]
   },
   {
    "id": "wc-100",
@@ -6109,8 +6139,11 @@
    "license": "Public domain",
    "thumb": "thumbs/wc-102.jpg",
    "image_url": "https://upload.wikimedia.org/wikipedia/commons/2/2a/Albert_Bierstadt_-_Mount_Brewer_from_King%27s_River_Canyon%2C_California.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
-   "content_id": "MY_F0187",
-   "cropped": true
+   "content_id": "MY_F0904",
+   "cropped": true,
+   "replaces": [
+    "MY_F0187"
+   ]
   },
   {
    "id": "wc-126",
