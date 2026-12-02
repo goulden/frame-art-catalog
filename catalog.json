@@ -9103,8 +9103,11 @@
    "license": "CC0",
    "thumb": "thumbs/si-1953.13.jpg",
    "image_url": "https://ids.si.edu/ids/download?id=SAAM-1953.13_1.jpg",
-   "content_id": "MY_F0234",
-   "cropped": true
+   "content_id": "MY_F1076",
+   "cropped": true,
+   "replaces": [
+    "MY_F0234"
+   ]
   },
   {
    "id": "si-1988.49.2",
@@ -9117,8 +9120,11 @@
    "license": "CC0",
    "thumb": "thumbs/si-1988.49.2.jpg",
    "image_url": "https://ids.si.edu/ids/download?id=SAAM-1988.49.2_1.jpg",
-   "content_id": "MY_F0280",
-   "cropped": true
+   "content_id": "MY_F1077",
+   "cropped": true,
+   "replaces": [
+    "MY_F0280"
+   ]
   },
   {
    "id": "si-1968.122A",
@@ -9131,8 +9137,11 @@
    "license": "CC0",
    "thumb": "thumbs/si-1968.122A.jpg",
    "image_url": "https://ids.si.edu/ids/download?id=SAAM-1968.122A_1.jpg",
-   "content_id": "MY_F0313",
-   "cropped": true
+   "content_id": "MY_F1078",
+   "cropped": true,
+   "replaces": [
+    "MY_F0313"
+   ]
   },
   {
    "id": "si-1983.95.58",
@@ -9145,8 +9154,11 @@
    "license": "CC0",
    "thumb": "thumbs/si-1983.95.58.jpg",
    "image_url": "https://ids.si.edu/ids/download?id=SAAM-1983.95.58_1.jpg",
-   "content_id": "MY_F0359",
-   "cropped": true
+   "content_id": "MY_F1079",
+   "cropped": true,
+   "replaces": [
+    "MY_F0359"
+   ]
   },
   {
    "id": "si-1983.95.119",
@@ -9159,8 +9171,11 @@
    "license": "CC0",
    "thumb": "thumbs/si-1983.95.119.jpg",
    "image_url": "https://ids.si.edu/ids/download?id=SAAM-1983.95.119_1.jpg",
-   "content_id": "MY_F0249",
-   "cropped": true
+   "content_id": "MY_F1080",
+   "cropped": true,
+   "replaces": [
+    "MY_F0249"
+   ]
   },
   {
    "id": "si-1956.11.34",
@@ -9173,8 +9188,11 @@
    "license": "CC0",
    "thumb": "thumbs/si-1956.11.34.jpg",
    "image_url": "https://ids.si.edu/ids/download?id=SAAM-1956.11.34_1.jpg",
-   "content_id": "MY_F0271",
-   "cropped": true
+   "content_id": "MY_F1081",
+   "cropped": true,
+   "replaces": [
+    "MY_F0271"
+   ]
   },
   {
    "id": "si-1965.14.4",
@@ -9187,8 +9205,11 @@
    "license": "CC0",
    "thumb": "thumbs/si-1965.14.4.jpg",
    "image_url": "https://ids.si.edu/ids/download?id=SAAM-1965.14.4_2.jpg",
-   "content_id": "MY_F0340",
-   "cropped": true
+   "content_id": "MY_F1082",
+   "cropped": true,
+   "replaces": [
+    "MY_F0340"
+   ]
   },
   {
    "id": "cc-0",
@@ -9201,8 +9222,11 @@
    "license": "CC BY-SA 4.0",
    "thumb": "thumbs/cc-0.jpg",
    "image_url": "https://upload.wikimedia.org/wikipedia/commons/5/51/%22Cardenal%22.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
-   "content_id": "MY_F0526",
-   "cropped": true
+   "content_id": "MY_F1083",
+   "cropped": true,
+   "replaces": [
+    "MY_F0526"
+   ]
   },
   {
    "id": "cc-1",
@@ -9215,8 +9239,11 @@
    "license": "CC BY-SA 4.0",
    "thumb": "thumbs/cc-1.jpg",
    "image_url": "https://upload.wikimedia.org/wikipedia/commons/f/f4/%22Codes%22_Abstract_Watercolor_Painting_by_Bruce_Black_%282020%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
-   "content_id": "MY_F0390",
-   "cropped": true
+   "content_id": "MY_F1084",
+   "cropped": true,
+   "replaces": [
+    "MY_F0390"
+   ]
   },
   {
    "id": "cc-2",
@@ -9229,8 +9256,11 @@
    "license": "CC BY-SA 3.0",
    "thumb": "thumbs/cc-2.jpg",
    "image_url": "https://upload.wikimedia.org/wikipedia/commons/d/d0/%22Dragon_Breath%22_by_Ray_L._Burggraf.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
-   "content_id": "MY_F0500",
-   "cropped": true
+   "content_id": "MY_F1085",
+   "cropped": true,
+   "replaces": [
+    "MY_F0500"
+   ]
   },
   {
    "id": "cc-3",
@@ -9243,8 +9273,11 @@
    "license": "CC BY-SA 4.0",
    "thumb": "thumbs/cc-3.jpg",
    "image_url": "https://upload.wikimedia.org/wikipedia/commons/3/34/%28obra_sem_titulo%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
-   "content_id": "MY_F0461",
-   "cropped": true
+   "content_id": "MY_F1086",
+   "cropped": true,
+   "replaces": [
+    "MY_F0461"
+   ]
   },
   {
    "id": "cc-11",
@@ -9257,8 +9290,11 @@
    "license": "CC BY-SA 3.0",
    "thumb": "thumbs/cc-11.jpg",
    "image_url": "https://upload.wikimedia.org/wikipedia/commons/b/bf/Bauer_Werner_Werk_2.JPG?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
-   "content_id": "MY_F0483",
-   "cropped": true
+   "content_id": "MY_F1087",
+   "cropped": true,
+   "replaces": [
+    "MY_F0483"
+   ]
   },
   {
    "id": "cc-12",
@@ -9271,8 +9307,11 @@
    "license": "CC BY-SA 3.0",
    "thumb": "thumbs/cc-12.jpg",
    "image_url": "https://upload.wikimedia.org/wikipedia/commons/7/7d/Berlin_-_Transitions_1%2C_%282012%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
-   "content_id": "MY_F0418",
-   "cropped": true
+   "content_id": "MY_F1088",
+   "cropped": true,
+   "replaces": [
+    "MY_F0418"
+   ]
   },
   {
    "id": "cc-17",
@@ -9285,8 +9324,11 @@
    "license": "CC BY-SA 4.0",
    "thumb": "thumbs/cc-17.jpg",
    "image_url": "https://upload.wikimedia.org/wikipedia/commons/8/82/DieterRudolph_1959.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
-   "content_id": "MY_F0449",
-   "cropped": true
+   "content_id": "MY_F1089",
+   "cropped": true,
+   "replaces": [
+    "MY_F0449"
+   ]
   },
   {
    "id": "cc-18",
@@ -9299,8 +9341,11 @@
    "license": "CC BY-SA 4.0",
    "thumb": "thumbs/cc-18.jpg",
    "image_url": "https://upload.wikimedia.org/wikipedia/commons/5/57/Dinant_%E2%80%93_36x48cm_Oil_on_Paper_by_Kinga_Ogieglo.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
-   "content_id": "MY_F0458",
-   "cropped": true
+   "content_id": "MY_F1090",
+   "cropped": true,
+   "replaces": [
+    "MY_F0458"
+   ]
   },
   {
    "id": "cc-19",
