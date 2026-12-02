@@ -10872,8 +10872,11 @@
    "license": "CC BY-SA 2.0",
    "thumb": "thumbs/cc-319.jpg",
    "image_url": "https://upload.wikimedia.org/wikipedia/commons/5/51/Route_03_%2829439115826%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
-   "content_id": "MY_F0441",
-   "cropped": true
+   "content_id": "MY_F1180",
+   "cropped": true,
+   "replaces": [
+    "MY_F0441"
+   ]
   },
   {
    "id": "cc-320",
@@ -10886,8 +10889,11 @@
    "license": "CC BY-SA 2.0",
    "thumb": "thumbs/cc-320.jpg",
    "image_url": "https://upload.wikimedia.org/wikipedia/commons/a/a6/Route_04_%2829384191352%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
-   "content_id": "MY_F0467",
-   "cropped": true
+   "content_id": "MY_F1181",
+   "cropped": true,
+   "replaces": [
+    "MY_F0467"
+   ]
   },
   {
    "id": "cc-321",
@@ -10900,8 +10906,11 @@
    "license": "CC BY-SA 2.0",
    "thumb": "thumbs/cc-321.jpg",
    "image_url": "https://upload.wikimedia.org/wikipedia/commons/3/3d/Route_05_%2829434115011%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
-   "content_id": "MY_F0445",
-   "cropped": true
+   "content_id": "MY_F1182",
+   "cropped": true,
+   "replaces": [
+    "MY_F0445"
+   ]
   },
   {
    "id": "cc-323",
@@ -10914,8 +10923,11 @@
    "license": "CC BY-SA 2.0",
    "thumb": "thumbs/cc-323.jpg",
    "image_url": "https://upload.wikimedia.org/wikipedia/commons/3/3b/Route_25_%2829665559800%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
-   "content_id": "MY_F0439",
-   "cropped": true
+   "content_id": "MY_F1183",
+   "cropped": true,
+   "replaces": [
+    "MY_F0439"
+   ]
   },
   {
    "id": "cc-326",
@@ -10928,8 +10940,11 @@
    "license": "CC BY-SA 4.0",
    "thumb": "thumbs/cc-326.jpg",
    "image_url": "https://upload.wikimedia.org/wikipedia/commons/f/f2/Signature_of_Acceptance.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
-   "content_id": "MY_F0515",
-   "cropped": true
+   "content_id": "MY_F1184",
+   "cropped": true,
+   "replaces": [
+    "MY_F0515"
+   ]
   },
   {
    "id": "cc-327",
@@ -10942,8 +10957,11 @@
    "license": "CC BY-SA 3.0",
    "thumb": "thumbs/cc-327.jpg",
    "image_url": "https://upload.wikimedia.org/wikipedia/commons/4/48/Sobre_los_Anillos.JPG?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
-   "content_id": "MY_F0473",
-   "cropped": true
+   "content_id": "MY_F1185",
+   "cropped": true,
+   "replaces": [
+    "MY_F0473"
+   ]
   },
   {
    "id": "cc-330",
@@ -10956,8 +10974,11 @@
    "license": "CC BY-SA 4.0",
    "thumb": "thumbs/cc-330.jpg",
    "image_url": "https://upload.wikimedia.org/wikipedia/commons/8/89/The_Geographer_by_Hanno_Karlhuber.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
-   "content_id": "MY_F0415",
-   "cropped": true
+   "content_id": "MY_F1186",
+   "cropped": true,
+   "replaces": [
+    "MY_F0415"
+   ]
   },
   {
    "id": "cc-331",
@@ -10970,8 +10991,11 @@
    "license": "CC BY-SA 4.0",
    "thumb": "thumbs/cc-331.jpg",
    "image_url": "https://upload.wikimedia.org/wikipedia/commons/3/3c/The_Girl_By_The_Sea_by_Hanno_Karlhuber.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
-   "content_id": "MY_F0384",
-   "cropped": true
+   "content_id": "MY_F1187",
+   "cropped": true,
+   "replaces": [
+    "MY_F0384"
+   ]
   },
   {
    "id": "cc-341",
@@ -10984,8 +11008,11 @@
    "license": "CC BY-SA 4.0",
    "thumb": "thumbs/cc-341.jpg",
    "image_url": "https://upload.wikimedia.org/wikipedia/commons/2/21/Windstille_by_Hanno_Karlhuber.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
-   "content_id": "MY_F0507",
-   "cropped": true
+   "content_id": "MY_F1188",
+   "cropped": true,
+   "replaces": [
+    "MY_F0507"
+   ]
   },
   {
    "id": "cc-344",
@@ -10998,8 +11025,11 @@
    "license": "CC BY-SA 4.0",
    "thumb": "thumbs/cc-344.jpg",
    "image_url": "https://upload.wikimedia.org/wikipedia/commons/e/e4/%D0%95%D0%BB%D0%B5%D0%BD%D0%B0_%D0%9F%D0%BE%D0%BB%D1%8F%D0%BA%D0%BE%D0%B2%D0%B0_-_%D0%9A%D0%B0%D0%BD%D0%B0%D0%BB_%D0%B2_%D0%90%D0%BC%D1%81%D1%82%D0%B5%D1%80%D0%B4%D0%B0%D0%BC%D0%B5_-%D0%90%D0%BA%D1%80%D0%B8%D0%BB_%D0%BD%D0%B0_%D1%85%D0%BE%D0%BB%D1%81%D1%82%D0%B5_.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
-   "content_id": "MY_F0395",
-   "cropped": true
+   "content_id": "MY_F1189",
+   "cropped": true,
+   "replaces": [
+    "MY_F0395"
+   ]
   },
   {
    "id": "cc-349",
@@ -11012,8 +11042,11 @@
    "license": "CC BY-SA 4.0",
    "thumb": "thumbs/cc-349.jpg",
    "image_url": "https://upload.wikimedia.org/wikipedia/commons/8/8f/Grande_Giverny.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
-   "content_id": "MY_F0527",
-   "cropped": true
+   "content_id": "MY_F1190",
+   "cropped": true,
+   "replaces": [
+    "MY_F0527"
+   ]
   },
   {
    "id": "cc-352",
@@ -11026,8 +11059,11 @@
    "license": "CC BY 4.0",
    "thumb": "thumbs/cc-352.jpg",
    "image_url": "https://upload.wikimedia.org/wikipedia/commons/5/53/Sakura_by_Iuliia_Kotenko_2024.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
-   "content_id": "MY_F0517",
-   "cropped": true
+   "content_id": "MY_F1191",
+   "cropped": true,
+   "replaces": [
+    "MY_F0517"
+   ]
   },
   {
    "id": "cc-370",
@@ -11040,8 +11076,11 @@
    "license": "CC BY-SA 4.0",
    "thumb": "thumbs/cc-370.jpg",
    "image_url": "https://upload.wikimedia.org/wikipedia/commons/e/e3/A_Parygin_1987_Mad_House_serigraphy.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
-   "content_id": "MY_F0525",
-   "cropped": true
+   "content_id": "MY_F1192",
+   "cropped": true,
+   "replaces": [
+    "MY_F0525"
+   ]
   },
   {
    "id": "cc-381",
@@ -11054,8 +11093,11 @@
    "license": "CC BY-SA 4.0",
    "thumb": "thumbs/cc-381.jpg",
    "image_url": "https://upload.wikimedia.org/wikipedia/commons/5/5c/Alexander_Glukhov._Tempus_fugit-II._2017.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
-   "content_id": "MY_F0425",
-   "cropped": true
+   "content_id": "MY_F1193",
+   "cropped": true,
+   "replaces": [
+    "MY_F0425"
+   ]
   },
   {
    "id": "cc-384",
