@@ -11705,8 +11705,11 @@
    "license": "CC BY 4.0",
    "thumb": "thumbs/cc-762.jpg",
    "image_url": "https://upload.wikimedia.org/wikipedia/commons/6/67/Autumn_in_the_village_by_Iuliia_Kotenko.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
-   "content_id": "MY_F0518",
-   "cropped": true
+   "content_id": "MY_F1229",
+   "cropped": true,
+   "replaces": [
+    "MY_F0518"
+   ]
   },
   {
    "id": "cc-776",
@@ -11719,8 +11722,11 @@
    "license": "Public domain",
    "thumb": "thumbs/cc-776.jpg",
    "image_url": "https://upload.wikimedia.org/wikipedia/commons/3/3a/ILYA_IVANOVICH_MASHKOV_%2C_STILL_LIFE_WITH_FRUIT.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
-   "content_id": "MY_F0427",
-   "cropped": true
+   "content_id": "MY_F1230",
+   "cropped": true,
+   "replaces": [
+    "MY_F0427"
+   ]
   },
   {
    "id": "cc-798",
@@ -11733,8 +11739,11 @@
    "license": "Public domain",
    "thumb": "thumbs/cc-798.jpg",
    "image_url": "https://upload.wikimedia.org/wikipedia/commons/5/5d/Paolo_Salvati_-_subjects_figment_of_the_imagination.JPG?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
-   "content_id": "MY_F0432",
-   "cropped": true
+   "content_id": "MY_F1231",
+   "cropped": true,
+   "replaces": [
+    "MY_F0432"
+   ]
   },
   {
    "id": "cc-820",
@@ -11747,8 +11756,11 @@
    "license": "CC BY-SA 3.0",
    "thumb": "thumbs/cc-820.jpg",
    "image_url": "https://upload.wikimedia.org/wikipedia/commons/6/65/Vaisseau_LeBon.JPG?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
-   "content_id": "MY_F0456",
-   "cropped": true
+   "content_id": "MY_F1232",
+   "cropped": true,
+   "replaces": [
+    "MY_F0456"
+   ]
   },
   {
    "id": "cc-822",
