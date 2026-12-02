@@ -5595,8 +5595,11 @@
    "license": "CC BY-SA 4.0",
    "thumb": "thumbs/wc-9.jpg",
    "image_url": "https://upload.wikimedia.org/wikipedia/commons/e/eb/1961_Space.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
-   "content_id": "MY_F0188",
-   "cropped": true
+   "content_id": "MY_F0873",
+   "cropped": true,
+   "replaces": [
+    "MY_F0188"
+   ]
   },
   {
    "id": "wc-10",
@@ -5609,8 +5612,11 @@
    "license": "CC BY-SA 4.0",
    "thumb": "thumbs/wc-10.jpg",
    "image_url": "https://upload.wikimedia.org/wikipedia/commons/b/bd/1965_Movement_in_Space.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
-   "content_id": "MY_F0176",
-   "cropped": true
+   "content_id": "MY_F0874",
+   "cropped": true,
+   "replaces": [
+    "MY_F0176"
+   ]
   },
   {
    "id": "wc-16",
@@ -5623,8 +5629,11 @@
    "license": "CC BY-SA 3.0",
    "thumb": "thumbs/wc-16.jpg",
    "image_url": "https://upload.wikimedia.org/wikipedia/commons/6/64/Amor_de_pareja.JPG?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
-   "content_id": "MY_F0204",
-   "cropped": true
+   "content_id": "MY_F0875",
+   "cropped": true,
+   "replaces": [
+    "MY_F0204"
+   ]
   },
   {
    "id": "wc-19",
@@ -5637,9 +5646,12 @@
    "license": "CC BY-SA 3.0",
    "thumb": "thumbs/wc-19.jpg",
    "image_url": "https://upload.wikimedia.org/wikipedia/commons/d/df/Antonio_Mu%C3%B1iz_-_Maximo_Override.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
-   "content_id": "MY_F0186",
+   "content_id": "MY_F0876",
    "cropped": true,
-   "year_approx": true
+   "year_approx": true,
+   "replaces": [
+    "MY_F0186"
+   ]
   },
   {
    "id": "wc-20",
@@ -5652,9 +5664,12 @@
    "license": "CC BY-SA 3.0",
    "thumb": "thumbs/wc-20.jpg",
    "image_url": "https://upload.wikimedia.org/wikipedia/commons/0/03/Antonio_Mu%C3%B1iz_-_My_Protectors.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
-   "content_id": "MY_F0193",
+   "content_id": "MY_F0877",
    "cropped": true,
-   "year_approx": true
+   "year_approx": true,
+   "replaces": [
+    "MY_F0193"
+   ]
   },
   {
    "id": "wc-21",
@@ -5667,8 +5682,11 @@
    "license": "CC BY-SA 3.0",
    "thumb": "thumbs/wc-21.jpg",
    "image_url": "https://upload.wikimedia.org/wikipedia/commons/5/5c/Antonio_Mu%C3%B1iz_-_Silent_Symphony.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
-   "content_id": "MY_F0174",
-   "cropped": true
+   "content_id": "MY_F0878",
+   "cropped": true,
+   "replaces": [
+    "MY_F0174"
+   ]
   },
   {
    "id": "wc-22",
@@ -5681,8 +5699,11 @@
    "license": "CC BY-SA 3.0",
    "thumb": "thumbs/wc-22.jpg",
    "image_url": "https://upload.wikimedia.org/wikipedia/commons/3/33/Antonio_Mu%C3%B1iz_-_Untitled.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
-   "content_id": "MY_F0225",
-   "cropped": true
+   "content_id": "MY_F0879",
+   "cropped": true,
+   "replaces": [
+    "MY_F0225"
+   ]
   },
   {
    "id": "wc-23",
@@ -5695,8 +5716,11 @@
    "license": "CC BY-SA 3.0",
    "thumb": "thumbs/wc-23.jpg",
    "image_url": "https://upload.wikimedia.org/wikipedia/commons/b/ba/Antonio_Mu%C3%B1iz_-_Untitled2.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
-   "content_id": "MY_F0226",
-   "cropped": true
+   "content_id": "MY_F0880",
+   "cropped": true,
+   "replaces": [
+    "MY_F0226"
+   ]
   },
   {
    "id": "wc-24",
@@ -5709,8 +5733,11 @@
    "license": "CC BY-SA 4.0",
    "thumb": "thumbs/wc-24.jpg",
    "image_url": "https://upload.wikimedia.org/wikipedia/commons/7/77/Archivo_de_Indias_%E2%80%93_30x42cm_Acrylic_On_Paper_by_Kinga_Ogieglo.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
-   "content_id": "MY_F0183",
-   "cropped": true
+   "content_id": "MY_F0881",
+   "cropped": true,
+   "replaces": [
+    "MY_F0183"
+   ]
   },
   {
    "id": "wc-25",
@@ -5723,8 +5750,11 @@
    "license": "CC BY 4.0",
    "thumb": "thumbs/wc-25.jpg",
    "image_url": "https://upload.wikimedia.org/wikipedia/commons/6/65/Arise_by_Edgar_Medina.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
-   "content_id": "MY_F0203",
-   "cropped": true
+   "content_id": "MY_F0882",
+   "cropped": true,
+   "replaces": [
+    "MY_F0203"
+   ]
   },
   {
    "id": "wc-26",
@@ -5737,8 +5767,11 @@
    "license": "CC BY-SA 4.0",
    "thumb": "thumbs/wc-26.jpg",
    "image_url": "https://upload.wikimedia.org/wikipedia/commons/8/8a/Back_To_Your_River.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
-   "content_id": "MY_F0222",
-   "cropped": true
+   "content_id": "MY_F0883",
+   "cropped": true,
+   "replaces": [
+    "MY_F0222"
+   ]
   },
   {
    "id": "wc-31",
@@ -5751,8 +5784,11 @@
    "license": "CC BY-SA 4.0",
    "thumb": "thumbs/wc-31.jpg",
    "image_url": "https://upload.wikimedia.org/wikipedia/commons/b/b9/Bliss_-_Acrylics_on_canvas.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
-   "content_id": "MY_F0223",
-   "cropped": true
+   "content_id": "MY_F0884",
+   "cropped": true,
+   "replaces": [
+    "MY_F0223"
+   ]
   },
   {
    "id": "wc-32",
@@ -5765,9 +5801,12 @@
    "license": "Public domain",
    "thumb": "thumbs/wc-32.jpg",
    "image_url": "https://upload.wikimedia.org/wikipedia/commons/d/df/Abstraction_by_Hugh_Henry_Breckenridge.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
-   "content_id": "MY_F0206",
+   "content_id": "MY_F0885",
    "cropped": true,
-   "year_approx": true
+   "year_approx": true,
+   "replaces": [
+    "MY_F0206"
+   ]
   },
   {
    "id": "wc-33",
@@ -5780,8 +5819,11 @@
    "license": "Public domain",
    "thumb": "thumbs/wc-33.jpg",
    "image_url": "https://upload.wikimedia.org/wikipedia/commons/b/bf/Burg_und_Sonne_-_Klee.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
-   "content_id": "MY_F0189",
-   "cropped": true
+   "content_id": "MY_F0886",
+   "cropped": true,
+   "replaces": [
+    "MY_F0189"
+   ]
   },
   {
    "id": "wc-34",
@@ -5794,8 +5836,11 @@
    "license": "CC BY-SA 4.0",
    "thumb": "thumbs/wc-34.jpg",
    "image_url": "https://upload.wikimedia.org/wikipedia/commons/9/96/Celeste_I.JPG?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
-   "content_id": "MY_F0224",
-   "cropped": true
+   "content_id": "MY_F0887",
+   "cropped": true,
+   "replaces": [
+    "MY_F0224"
+   ]
   },
   {
    "id": "wc-38",
