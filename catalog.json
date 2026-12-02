@@ -6429,9 +6429,12 @@
    "license": "Public domain",
    "thumb": "thumbs/wc-117.jpg",
    "image_url": "https://upload.wikimedia.org/wikipedia/commons/d/de/Autumn_Landscape-Edward_Herbert_Barnard.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
-   "content_id": "MY_F0209",
+   "content_id": "MY_F0921",
    "cropped": true,
-   "year_approx": true
+   "year_approx": true,
+   "replaces": [
+    "MY_F0209"
+   ]
   },
   {
    "id": "wc-119",
@@ -6444,8 +6447,11 @@
    "license": "Public domain",
    "thumb": "thumbs/wc-119.jpg",
    "image_url": "https://upload.wikimedia.org/wikipedia/commons/d/d7/Edward_Bailey_painting_of_Wailuku_and_Iao_Valley.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
-   "content_id": "MY_F0199",
-   "cropped": true
+   "content_id": "MY_F0922",
+   "cropped": true,
+   "replaces": [
+    "MY_F0199"
+   ]
   },
   {
    "id": "wc-122",
@@ -6458,8 +6464,11 @@
    "license": "Public domain",
    "thumb": "thumbs/wc-122.jpg",
    "image_url": "https://upload.wikimedia.org/wikipedia/commons/7/7e/Berkshire_Landscape01-Arthur_Parton-1872.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
-   "content_id": "MY_F0184",
-   "cropped": true
+   "content_id": "MY_F0923",
+   "cropped": true,
+   "replaces": [
+    "MY_F0184"
+   ]
   },
   {
    "id": "wc-116",
@@ -6472,9 +6481,12 @@
    "license": "Public domain",
    "thumb": "thumbs/wc-116.jpg",
    "image_url": "https://upload.wikimedia.org/wikipedia/commons/8/82/Autumn_Lake_New_Hampshire-Edward_W_Nichols.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
-   "content_id": "MY_F0191",
+   "content_id": "MY_F0924",
    "cropped": true,
-   "year_approx": true
+   "year_approx": true,
+   "replaces": [
+    "MY_F0191"
+   ]
   },
   {
    "id": "wc-148",
@@ -6487,9 +6499,12 @@
    "license": "CC BY-SA 4.0",
    "thumb": "thumbs/wc-148.jpg",
    "image_url": "https://upload.wikimedia.org/wikipedia/commons/7/75/Wassily_kandinsky%2C_kallm%C3%BCnz%2C_montagne_verde_chiaro%2C_1903%2C_03.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
-   "content_id": "MY_F0181",
+   "content_id": "MY_F0925",
    "cropped": true,
-   "year_approx": true
+   "year_approx": true,
+   "replaces": [
+    "MY_F0181"
+   ]
   },
   {
    "id": "wc-149",
