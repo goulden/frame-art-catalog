@@ -11841,8 +11841,11 @@
    "license": "CC0",
    "thumb": "thumbs/cc-829.jpg",
    "image_url": "https://upload.wikimedia.org/wikipedia/commons/a/a4/Sunrise_with_flowers_and_sky_--_13_of_33.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
-   "content_id": "MY_F0404",
-   "cropped": true
+   "content_id": "MY_F1237",
+   "cropped": true,
+   "replaces": [
+    "MY_F0404"
+   ]
   },
   {
    "id": "cc-831",
@@ -11855,8 +11858,11 @@
    "license": "CC BY 3.0",
    "thumb": "thumbs/cc-831.jpg",
    "image_url": "https://upload.wikimedia.org/wikipedia/commons/e/e5/A-detail_hun_painting.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
-   "content_id": "MY_F0476",
-   "cropped": true
+   "content_id": "MY_F1238",
+   "cropped": true,
+   "replaces": [
+    "MY_F0476"
+   ]
   },
   {
    "id": "cc-836",
@@ -11869,8 +11875,11 @@
    "license": "CC BY-SA 4.0",
    "thumb": "thumbs/cc-836.jpg",
    "image_url": "https://upload.wikimedia.org/wikipedia/commons/6/61/JMC_-_2000_-_1.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
-   "content_id": "MY_F0413",
-   "cropped": true
+   "content_id": "MY_F1239",
+   "cropped": true,
+   "replaces": [
+    "MY_F0413"
+   ]
   },
   {
    "id": "cma-92937",
@@ -11883,9 +11892,12 @@
    "license": "CC0 (Cleveland Museum of Art Open Access)",
    "thumb": "thumbs/cma-92937.jpg",
    "image_url": "https://openaccess-cdn.clevelandart.org/1922.1133/1922.1133_print.jpg",
-   "content_id": "MY_F0601",
+   "content_id": "MY_F1240",
    "set": "fig",
-   "cropped": true
+   "cropped": true,
+   "replaces": [
+    "MY_F0601"
+   ]
   },
   {
    "id": "cma-136510",
@@ -11898,9 +11910,12 @@
    "license": "CC0 (Cleveland Museum of Art Open Access)",
    "thumb": "thumbs/cma-136510.jpg",
    "image_url": "https://openaccess-cdn.clevelandart.org/1960.81/1960.81_print.jpg",
-   "content_id": "MY_F0643",
+   "content_id": "MY_F1241",
    "set": "fig",
-   "cropped": true
+   "cropped": true,
+   "replaces": [
+    "MY_F0643"
+   ]
   },
   {
    "id": "cma-106088",
@@ -11913,9 +11928,12 @@
    "license": "CC0 (Cleveland Museum of Art Open Access)",
    "thumb": "thumbs/cma-106088.jpg",
    "image_url": "https://openaccess-cdn.clevelandart.org/1924.195/1924.195_print.jpg",
-   "content_id": "MY_F0608",
+   "content_id": "MY_F1242",
    "set": "fig",
-   "cropped": true
+   "cropped": true,
+   "replaces": [
+    "MY_F0608"
+   ]
   },
   {
    "id": "cma-93234",
@@ -11928,9 +11946,12 @@
    "license": "CC0 (Cleveland Museum of Art Open Access)",
    "thumb": "thumbs/cma-93234.jpg",
    "image_url": "https://openaccess-cdn.clevelandart.org/1926.1653/1926.1653_print.jpg",
-   "content_id": "MY_F0632",
+   "content_id": "MY_F1243",
    "set": "fig",
-   "cropped": true
+   "cropped": true,
+   "replaces": [
+    "MY_F0632"
+   ]
   },
   {
    "id": "cma-93015",
@@ -11943,9 +11964,12 @@
    "license": "CC0 (Cleveland Museum of Art Open Access)",
    "thumb": "thumbs/cma-93015.jpg",
    "image_url": "https://openaccess-cdn.clevelandart.org/1923.1339/1923.1339_print.jpg",
-   "content_id": "MY_F0588",
+   "content_id": "MY_F1244",
    "set": "fig",
-   "cropped": true
+   "cropped": true,
+   "replaces": [
+    "MY_F0588"
+   ]
   },
   {
    "id": "cma-164314",
@@ -11958,9 +11982,12 @@
    "license": "CC0 (Cleveland Museum of Art Open Access)",
    "thumb": "thumbs/cma-164314.jpg",
    "image_url": "https://openaccess-cdn.clevelandart.org/2005.4/2005.4_print.jpg",
-   "content_id": "MY_F0586",
+   "content_id": "MY_F1245",
    "set": "fig",
-   "cropped": true
+   "cropped": true,
+   "replaces": [
+    "MY_F0586"
+   ]
   },
   {
    "id": "cma-85861",
@@ -11973,9 +12000,12 @@
    "license": "CC0 (Cleveland Museum of Art Open Access)",
    "thumb": "thumbs/cma-85861.jpg",
    "image_url": "https://openaccess-cdn.clevelandart.org/2020.120/2020.120_print.jpg",
-   "content_id": "MY_F0752",
+   "content_id": "MY_F1246",
    "set": "fig",
-   "cropped": true
+   "cropped": true,
+   "replaces": [
+    "MY_F0752"
+   ]
   },
   {
    "id": "cma-159482",
@@ -11988,9 +12018,12 @@
    "license": "CC0 (Cleveland Museum of Art Open Access)",
    "thumb": "thumbs/cma-159482.jpg",
    "image_url": "https://openaccess-cdn.clevelandart.org/1996.256/1996.256_print.jpg",
-   "content_id": "MY_F0627",
+   "content_id": "MY_F1247",
    "set": "fig",
-   "cropped": true
+   "cropped": true,
+   "replaces": [
+    "MY_F0627"
+   ]
   },
   {
    "id": "cma-152265",
@@ -12003,9 +12036,12 @@
    "license": "CC0 (Cleveland Museum of Art Open Access)",
    "thumb": "thumbs/cma-152265.jpg",
    "image_url": "https://openaccess-cdn.clevelandart.org/1985.145/1985.145_print.jpg",
-   "content_id": "MY_F0607",
+   "content_id": "MY_F1248",
    "set": "fig",
-   "cropped": true
+   "cropped": true,
+   "replaces": [
+    "MY_F0607"
+   ]
   },
   {
    "id": "cma-162089",
@@ -12018,9 +12054,12 @@
    "license": "CC0 (Cleveland Museum of Art Open Access)",
    "thumb": "thumbs/cma-162089.jpg",
    "image_url": "https://openaccess-cdn.clevelandart.org/2001.41.a/2001.41.a_print.jpg",
-   "content_id": "MY_F0599",
+   "content_id": "MY_F1249",
    "set": "fig",
-   "cropped": true
+   "cropped": true,
+   "replaces": [
+    "MY_F0599"
+   ]
   },
   {
    "id": "cma-162090",
@@ -12033,9 +12072,12 @@
    "license": "CC0 (Cleveland Museum of Art Open Access)",
    "thumb": "thumbs/cma-162090.jpg",
    "image_url": "https://openaccess-cdn.clevelandart.org/2001.41.b/2001.41.b_print.jpg",
-   "content_id": "MY_F0595",
+   "content_id": "MY_F1250",
    "set": "fig",
-   "cropped": true
+   "cropped": true,
+   "replaces": [
+    "MY_F0595"
+   ]
   },
   {
    "id": "cma-150100",
@@ -12048,9 +12090,12 @@
    "license": "CC0 (Cleveland Museum of Art Open Access)",
    "thumb": "thumbs/cma-150100.jpg",
    "image_url": "https://openaccess-cdn.clevelandart.org/1980.302/1980.302_print.jpg",
-   "content_id": "MY_F0622",
+   "content_id": "MY_F1251",
    "set": "fig",
-   "cropped": true
+   "cropped": true,
+   "replaces": [
+    "MY_F0622"
+   ]
   },
   {
    "id": "cma-121343",
