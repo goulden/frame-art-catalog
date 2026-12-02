@@ -13459,9 +13459,12 @@
    "license": "CC0 (National Gallery of Art Open Access)",
    "thumb": "thumbs/nga-32587.jpg",
    "image_url": "https://api.nga.gov/iiif/baa196ea-c6c8-4fcc-b320-5ebb2f49c8cb/full/!3840,3840/0/default.jpg",
-   "content_id": "MY_F0685",
+   "content_id": "MY_F1327",
    "set": "fig",
-   "cropped": true
+   "cropped": true,
+   "replaces": [
+    "MY_F0685"
+   ]
   },
   {
    "id": "nga-41582",
@@ -13474,9 +13477,12 @@
    "license": "CC0 (National Gallery of Art Open Access)",
    "thumb": "thumbs/nga-41582.jpg",
    "image_url": "https://api.nga.gov/iiif/901465e5-58b1-458d-9579-4ef7ed508bd5/full/!3840,3840/0/default.jpg",
-   "content_id": "MY_F0731",
+   "content_id": "MY_F1328",
    "set": "fig",
-   "cropped": true
+   "cropped": true,
+   "replaces": [
+    "MY_F0731"
+   ]
   },
   {
    "id": "nga-42500",
@@ -13489,9 +13495,12 @@
    "license": "CC0 (National Gallery of Art Open Access)",
    "thumb": "thumbs/nga-42500.jpg",
    "image_url": "https://api.nga.gov/iiif/6de0d1c2-db76-4d0f-bd86-2424b22ad37f/full/!3840,3840/0/default.jpg",
-   "content_id": "MY_F0760",
+   "content_id": "MY_F1329",
    "set": "fig",
-   "cropped": true
+   "cropped": true,
+   "replaces": [
+    "MY_F0760"
+   ]
   },
   {
    "id": "nga-42501",
@@ -13504,9 +13513,12 @@
    "license": "CC0 (National Gallery of Art Open Access)",
    "thumb": "thumbs/nga-42501.jpg",
    "image_url": "https://api.nga.gov/iiif/96394d47-b61d-4651-85c2-4452fde6ef99/full/!3840,3840/0/default.jpg",
-   "content_id": "MY_F0726",
+   "content_id": "MY_F1330",
    "set": "fig",
-   "cropped": true
+   "cropped": true,
+   "replaces": [
+    "MY_F0726"
+   ]
   },
   {
    "id": "nga-42502",
@@ -13519,9 +13531,12 @@
    "license": "CC0 (National Gallery of Art Open Access)",
    "thumb": "thumbs/nga-42502.jpg",
    "image_url": "https://api.nga.gov/iiif/7c8d0489-241c-4645-8f95-6dd764d43626/full/!3840,3840/0/default.jpg",
-   "content_id": "MY_F0661",
+   "content_id": "MY_F1331",
    "set": "fig",
-   "cropped": true
+   "cropped": true,
+   "replaces": [
+    "MY_F0661"
+   ]
   },
   {
    "id": "nga-45852",
@@ -13534,9 +13549,12 @@
    "license": "CC0 (National Gallery of Art Open Access)",
    "thumb": "thumbs/nga-45852.jpg",
    "image_url": "https://api.nga.gov/iiif/e2430630-f7d2-49b7-9b96-0e09938603c2/full/!3840,3840/0/default.jpg",
-   "content_id": "MY_F0706",
+   "content_id": "MY_F1332",
    "set": "fig",
-   "cropped": true
+   "cropped": true,
+   "replaces": [
+    "MY_F0706"
+   ]
   },
   {
    "id": "nga-46479",
@@ -13549,9 +13567,12 @@
    "license": "CC0 (National Gallery of Art Open Access)",
    "thumb": "thumbs/nga-46479.jpg",
    "image_url": "https://api.nga.gov/iiif/b94db39d-9c08-4e31-9373-a042b662ead6/full/!3840,3840/0/default.jpg",
-   "content_id": "MY_F0753",
+   "content_id": "MY_F1333",
    "set": "fig",
-   "cropped": true
+   "cropped": true,
+   "replaces": [
+    "MY_F0753"
+   ]
   },
   {
    "id": "nga-46480",
@@ -13564,9 +13585,12 @@
    "license": "CC0 (National Gallery of Art Open Access)",
    "thumb": "thumbs/nga-46480.jpg",
    "image_url": "https://api.nga.gov/iiif/647b0ec9-3894-4e13-b0ae-a263b4898abe/full/!3840,3840/0/default.jpg",
-   "content_id": "MY_F0697",
+   "content_id": "MY_F1334",
    "set": "fig",
-   "cropped": true
+   "cropped": true,
+   "replaces": [
+    "MY_F0697"
+   ]
   },
   {
    "id": "nga-46481",
@@ -13579,9 +13603,12 @@
    "license": "CC0 (National Gallery of Art Open Access)",
    "thumb": "thumbs/nga-46481.jpg",
    "image_url": "https://api.nga.gov/iiif/23a2e880-4b64-4ac1-95de-42f391a759ea/full/!3840,3840/0/default.jpg",
-   "content_id": "MY_F0675",
+   "content_id": "MY_F1335",
    "set": "fig",
-   "cropped": true
+   "cropped": true,
+   "replaces": [
+    "MY_F0675"
+   ]
   },
   {
    "id": "nga-46485",
@@ -13594,9 +13621,12 @@
    "license": "CC0 (National Gallery of Art Open Access)",
    "thumb": "thumbs/nga-46485.jpg",
    "image_url": "https://api.nga.gov/iiif/388d34c4-2515-480f-8184-424ed1a758a7/full/!3840,3840/0/default.jpg",
-   "content_id": "MY_F0721",
+   "content_id": "MY_F1336",
    "set": "fig",
-   "cropped": true
+   "cropped": true,
+   "replaces": [
+    "MY_F0721"
+   ]
   },
   {
    "id": "nga-47182",
@@ -13609,9 +13639,12 @@
    "license": "CC0 (National Gallery of Art Open Access)",
    "thumb": "thumbs/nga-47182.jpg",
    "image_url": "https://api.nga.gov/iiif/88878e05-dc56-4455-8736-91bf99412fea/full/!3840,3840/0/default.jpg",
-   "content_id": "MY_F0665",
+   "content_id": "MY_F1337",
    "set": "fig",
-   "cropped": true
+   "cropped": true,
+   "replaces": [
+    "MY_F0665"
+   ]
   },
   {
    "id": "nga-52156",
@@ -13624,9 +13657,12 @@
    "license": "CC0 (National Gallery of Art Open Access)",
    "thumb": "thumbs/nga-52156.jpg",
    "image_url": "https://api.nga.gov/iiif/c50251b6-5e1f-4fdc-a37c-153a42b2fe2b/full/!3840,3840/0/default.jpg",
-   "content_id": "MY_F0670",
+   "content_id": "MY_F1338",
    "set": "fig",
-   "cropped": true
+   "cropped": true,
+   "replaces": [
+    "MY_F0670"
+   ]
   },
   {
    "id": "nga-52158",
@@ -13639,9 +13675,12 @@
    "license": "CC0 (National Gallery of Art Open Access)",
    "thumb": "thumbs/nga-52158.jpg",
    "image_url": "https://api.nga.gov/iiif/ce2428ad-dd31-4049-8f9a-d63ae483070e/full/!3840,3840/0/default.jpg",
-   "content_id": "MY_F0762",
+   "content_id": "MY_F1339",
    "set": "fig",
-   "cropped": true
+   "cropped": true,
+   "replaces": [
+    "MY_F0762"
+   ]
   },
   {
    "id": "nga-52159",
@@ -13654,9 +13693,12 @@
    "license": "CC0 (National Gallery of Art Open Access)",
    "thumb": "thumbs/nga-52159.jpg",
    "image_url": "https://api.nga.gov/iiif/02c8ff0d-dc16-4120-b611-90a2ed8de407/full/!3840,3840/0/default.jpg",
-   "content_id": "MY_F0749",
+   "content_id": "MY_F1340",
    "set": "fig",
-   "cropped": true
+   "cropped": true,
+   "replaces": [
+    "MY_F0749"
+   ]
   },
   {
    "id": "nga-52161",
@@ -13669,9 +13711,12 @@
    "license": "CC0 (National Gallery of Art Open Access)",
    "thumb": "thumbs/nga-52161.jpg",
    "image_url": "https://api.nga.gov/iiif/5258dd44-266b-4d20-b4eb-d8a26f5ecdda/full/!3840,3840/0/default.jpg",
-   "content_id": "MY_F0677",
+   "content_id": "MY_F1341",
    "set": "fig",
-   "cropped": true
+   "cropped": true,
+   "replaces": [
+    "MY_F0677"
+   ]
   },
   {
    "id": "nga-52245",
