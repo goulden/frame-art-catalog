@@ -11620,8 +11620,11 @@
    "license": "CC BY-SA 4.0",
    "thumb": "thumbs/cc-730.jpg",
    "image_url": "https://upload.wikimedia.org/wikipedia/commons/d/dc/%D0%94%D0%B6%D1%83%D0%BD%D0%B3%D0%BB%D0%B8_%D0%BD%D0%B0_%D0%9F%D0%B0%D0%BD%D0%B4%D0%BE%D1%80%D0%B5.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
-   "content_id": "MY_F0492",
-   "cropped": true
+   "content_id": "MY_F1224",
+   "cropped": true,
+   "replaces": [
+    "MY_F0492"
+   ]
   },
   {
    "id": "cc-731",
@@ -11634,8 +11637,11 @@
    "license": "CC BY-SA 4.0",
    "thumb": "thumbs/cc-731.jpg",
    "image_url": "https://upload.wikimedia.org/wikipedia/commons/5/5d/%D0%96%D0%B0%D1%80-%D0%BF%D1%82%D0%B8%D1%86%D0%B0.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
-   "content_id": "MY_F0495",
-   "cropped": true
+   "content_id": "MY_F1225",
+   "cropped": true,
+   "replaces": [
+    "MY_F0495"
+   ]
   },
   {
    "id": "cc-734",
@@ -11648,8 +11654,11 @@
    "license": "CC BY-SA 4.0",
    "thumb": "thumbs/cc-734.jpg",
    "image_url": "https://upload.wikimedia.org/wikipedia/commons/b/be/%D0%9A%D0%B0%D0%BC%D0%B5%D0%BD%D0%BD%D1%8B%D0%B9_%D1%86%D0%B2%D0%B5%D1%82%D0%BE%D0%BA_%D0%BA%D1%80%D0%B8%D1%81%D0%BB%D0%B0%D0%BB%D0%BB%D0%B0.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
-   "content_id": "MY_F0401",
-   "cropped": true
+   "content_id": "MY_F1226",
+   "cropped": true,
+   "replaces": [
+    "MY_F0401"
+   ]
   },
   {
    "id": "cc-736",
@@ -11662,8 +11671,11 @@
    "license": "CC BY-SA 4.0",
    "thumb": "thumbs/cc-736.jpg",
    "image_url": "https://upload.wikimedia.org/wikipedia/commons/b/b1/%D0%9A%D1%80%D0%B8%D1%81%D1%82%D0%B0%D0%BB%D1%8C%D0%BD%D0%B0%D1%8F_%D0%B0%D0%B1%D1%81%D1%82%D1%80%D0%B0%D0%BA%D1%86%D0%B8%D1%8F.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
-   "content_id": "MY_F0490",
-   "cropped": true
+   "content_id": "MY_F1227",
+   "cropped": true,
+   "replaces": [
+    "MY_F0490"
+   ]
   },
   {
    "id": "cc-755",
@@ -11676,8 +11688,11 @@
    "license": "CC BY-SA 4.0",
    "thumb": "thumbs/cc-755.jpg",
    "image_url": "https://upload.wikimedia.org/wikipedia/commons/a/ae/%27Rows%27%2C_Carl_Plate%2C_collage_1975.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
-   "content_id": "MY_F0465",
-   "cropped": true
+   "content_id": "MY_F1228",
+   "cropped": true,
+   "replaces": [
+    "MY_F0465"
+   ]
   },
   {
    "id": "cc-762",
