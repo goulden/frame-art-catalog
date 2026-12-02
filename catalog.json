@@ -10617,8 +10617,11 @@
    "license": "CC BY-SA 4.0",
    "thumb": "thumbs/cc-279.jpg",
    "image_url": "https://upload.wikimedia.org/wikipedia/commons/5/57/%D0%90%D0%BB%D0%B5%D0%BA%D1%81%D0%B0%D0%BD%D0%B4%D1%80_%D0%92%D0%BB%D0%B0%D0%B4%D0%B8%D0%BC%D0%B8%D1%80%D0%BE%D0%B2%D0%B8%D1%87_%D0%93%D0%BB%D1%83%D1%85%D0%BE%D0%B2._%D0%A1%D0%BE%D1%82%D0%B2%D0%BE%D1%80%D0%B5%D0%BD%D0%B8%D0%B5_%D0%90%D0%B4%D0%B0%D0%BC%D0%B0._2017._%D0%A5%D0%BE%D0%BB%D1%81%D1%82%2C_%D0%B0%D0%BA%D1%80%D0%B8%D0%BB._24%D0%A518.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
-   "content_id": "MY_F0444",
-   "cropped": true
+   "content_id": "MY_F1165",
+   "cropped": true,
+   "replaces": [
+    "MY_F0444"
+   ]
   },
   {
    "id": "cc-281",
@@ -10631,8 +10634,11 @@
    "license": "CC BY-SA 4.0",
    "thumb": "thumbs/cc-281.jpg",
    "image_url": "https://upload.wikimedia.org/wikipedia/commons/7/70/%D0%9A%D0%B0%D1%80%D1%82%D0%B8%D0%BD%D0%B0_%D0%91%D0%B5%D1%80%D0%BC%D1%83%D0%B4%D1%81%D0%BA%D0%B8%D0%B9_%D1%82%D1%80%D0%B5%D1%83%D0%B3%D0%BE%D0%BB%D1%8C%D0%BD%D0%B8%D0%BA.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
-   "content_id": "MY_F0505",
-   "cropped": true
+   "content_id": "MY_F1166",
+   "cropped": true,
+   "replaces": [
+    "MY_F0505"
+   ]
   },
   {
    "id": "cc-291",
@@ -10645,8 +10651,11 @@
    "license": "CC BY 4.0",
    "thumb": "thumbs/cc-291.jpg",
    "image_url": "https://upload.wikimedia.org/wikipedia/commons/3/3b/Chico_da_Silva_-_1971_-_Dragons_-_Acrylic_on_canvas_-_64x80_cm_-_Jo%C3%A3o_Cunha_Collection.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
-   "content_id": "MY_F0389",
-   "cropped": true
+   "content_id": "MY_F1167",
+   "cropped": true,
+   "replaces": [
+    "MY_F0389"
+   ]
   },
   {
    "id": "cc-292",
@@ -10659,8 +10668,11 @@
    "license": "CC BY 4.0",
    "thumb": "thumbs/cc-292.jpg",
    "image_url": "https://upload.wikimedia.org/wikipedia/commons/4/4f/Chico_da_Silva_-_1971_-_Untitled_%28serpent-bird%29_-_Acrylic_on_canvas_-_57x71_cm_-_Jo%C3%A3o_Cunha_Collection.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
-   "content_id": "MY_F0423",
-   "cropped": true
+   "content_id": "MY_F1168",
+   "cropped": true,
+   "replaces": [
+    "MY_F0423"
+   ]
   },
   {
    "id": "cc-293",
@@ -10673,8 +10685,11 @@
    "license": "CC BY 4.0",
    "thumb": "thumbs/cc-293.jpg",
    "image_url": "https://upload.wikimedia.org/wikipedia/commons/6/61/Chico_da_Silva_-_1972_-_Untitled_%28bird_and_fish%29_-_Acrylic_on_canvas_-_60x72_cm_-_Jo%C3%A3o_Cunha_Collection.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
-   "content_id": "MY_F0448",
-   "cropped": true
+   "content_id": "MY_F1169",
+   "cropped": true,
+   "replaces": [
+    "MY_F0448"
+   ]
   },
   {
    "id": "cc-294",
@@ -10687,8 +10702,11 @@
    "license": "CC BY 4.0",
    "thumb": "thumbs/cc-294.jpg",
    "image_url": "https://upload.wikimedia.org/wikipedia/commons/d/d2/Chico_da_Silva_-_1972_-_Untitled_%28birds%29_-_Acrylic_on_canvas_-_77x89_cm_-_Jo%C3%A3o_Cunha_Collection.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
-   "content_id": "MY_F0393",
-   "cropped": true
+   "content_id": "MY_F1170",
+   "cropped": true,
+   "replaces": [
+    "MY_F0393"
+   ]
   },
   {
    "id": "cc-295",
@@ -10701,8 +10719,11 @@
    "license": "CC BY 4.0",
    "thumb": "thumbs/cc-295.jpg",
    "image_url": "https://upload.wikimedia.org/wikipedia/commons/e/ef/Chico_da_Silva_-_1973_-_Dragon_and_Serpent_-_Acrylic_on_paper_-_70x100_cm_-_Jo%C3%A3o_Cunha_Collection.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
-   "content_id": "MY_F0434",
-   "cropped": true
+   "content_id": "MY_F1171",
+   "cropped": true,
+   "replaces": [
+    "MY_F0434"
+   ]
   },
   {
    "id": "cc-296",
@@ -10715,8 +10736,11 @@
    "license": "CC BY 4.0",
    "thumb": "thumbs/cc-296.jpg",
    "image_url": "https://upload.wikimedia.org/wikipedia/commons/f/f2/Chico_da_Silva_-_1978_-_Fantastic_Animals_-_Acrylic_on_canvas_-_42x60_cm_-_Jo%C3%A3o_Cunha_Collection.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
-   "content_id": "MY_F0522",
-   "cropped": true
+   "content_id": "MY_F1172",
+   "cropped": true,
+   "replaces": [
+    "MY_F0522"
+   ]
   },
   {
    "id": "cc-305",
@@ -10729,8 +10753,11 @@
    "license": "CC BY 3.0",
    "thumb": "thumbs/cc-305.jpg",
    "image_url": "https://upload.wikimedia.org/wikipedia/commons/b/b6/Kolbj%C3%B8rn_H%C3%A5seth_-_%22Bevegelsesm%C3%B8nster%22%2C_akryl_2007%2C_89_x_116_cm.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
-   "content_id": "MY_F0487",
-   "cropped": true
+   "content_id": "MY_F1173",
+   "cropped": true,
+   "replaces": [
+    "MY_F0487"
+   ]
   },
   {
    "id": "cc-307",
@@ -10743,8 +10770,11 @@
    "license": "CC BY-SA 4.0",
    "thumb": "thumbs/cc-307.jpg",
    "image_url": "https://upload.wikimedia.org/wikipedia/commons/3/38/Luster.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
-   "content_id": "MY_F0519",
-   "cropped": true
+   "content_id": "MY_F1174",
+   "cropped": true,
+   "replaces": [
+    "MY_F0519"
+   ]
   },
   {
    "id": "cc-311",
@@ -10757,8 +10787,11 @@
    "license": "CC BY-SA 3.0",
    "thumb": "thumbs/cc-311.jpg",
    "image_url": "https://upload.wikimedia.org/wikipedia/commons/9/9f/Oeggerli_Engadin_1.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
-   "content_id": "MY_F0532",
-   "cropped": true
+   "content_id": "MY_F1175",
+   "cropped": true,
+   "replaces": [
+    "MY_F0532"
+   ]
   },
   {
    "id": "cc-312",
@@ -10771,8 +10804,11 @@
    "license": "CC BY-SA 3.0",
    "thumb": "thumbs/cc-312.jpg",
    "image_url": "https://upload.wikimedia.org/wikipedia/commons/b/b7/Oeggerli_Piz_Lagrev_1.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
-   "content_id": "MY_F0529",
-   "cropped": true
+   "content_id": "MY_F1176",
+   "cropped": true,
+   "replaces": [
+    "MY_F0529"
+   ]
   },
   {
    "id": "cc-313",
@@ -10785,8 +10821,11 @@
    "license": "CC BY-SA 4.0",
    "thumb": "thumbs/cc-313.jpg",
    "image_url": "https://upload.wikimedia.org/wikipedia/commons/4/4d/Paint_Texture.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
-   "content_id": "MY_F0477",
-   "cropped": true
+   "content_id": "MY_F1177",
+   "cropped": true,
+   "replaces": [
+    "MY_F0477"
+   ]
   },
   {
    "id": "cc-314",
@@ -10799,8 +10838,11 @@
    "license": "CC BY-SA 4.0",
    "thumb": "thumbs/cc-314.jpg",
    "image_url": "https://upload.wikimedia.org/wikipedia/commons/5/5e/Peace_and_war.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
-   "content_id": "MY_F0403",
-   "cropped": true
+   "content_id": "MY_F1178",
+   "cropped": true,
+   "replaces": [
+    "MY_F0403"
+   ]
   },
   {
    "id": "cc-317",
@@ -10813,8 +10855,11 @@
    "license": "CC BY-SA 4.0",
    "thumb": "thumbs/cc-317.jpg",
    "image_url": "https://upload.wikimedia.org/wikipedia/commons/5/5c/Ricerca_della_verit%C3%A0_%282%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
-   "content_id": "MY_F0459",
-   "cropped": true
+   "content_id": "MY_F1179",
+   "cropped": true,
+   "replaces": [
+    "MY_F0459"
+   ]
   },
   {
    "id": "cc-319",
