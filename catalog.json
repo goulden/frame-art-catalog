@@ -11110,8 +11110,11 @@
    "license": "CC BY-SA 4.0",
    "thumb": "thumbs/cc-384.jpg",
    "image_url": "https://upload.wikimedia.org/wikipedia/commons/a/ab/Alexey_Akindinov._Blacksmith._1998.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
-   "content_id": "MY_F0409",
-   "cropped": true
+   "content_id": "MY_F1194",
+   "cropped": true,
+   "replaces": [
+    "MY_F0409"
+   ]
   },
   {
    "id": "cc-385",
