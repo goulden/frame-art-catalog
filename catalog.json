@@ -9562,8 +9562,11 @@
    "license": "CC BY-SA 3.0",
    "thumb": "thumbs/cc-39.jpg",
    "image_url": "https://upload.wikimedia.org/wikipedia/commons/9/90/Landscape001.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
-   "content_id": "MY_F0511",
-   "cropped": true
+   "content_id": "MY_F1103",
+   "cropped": true,
+   "replaces": [
+    "MY_F0511"
+   ]
   },
   {
    "id": "cc-40",
@@ -9576,8 +9579,11 @@
    "license": "CC BY-SA 3.0",
    "thumb": "thumbs/cc-40.jpg",
    "image_url": "https://upload.wikimedia.org/wikipedia/commons/8/8c/Lars_Tiller_Painting_I.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
-   "content_id": "MY_F0457",
-   "cropped": true
+   "content_id": "MY_F1104",
+   "cropped": true,
+   "replaces": [
+    "MY_F0457"
+   ]
   },
   {
    "id": "cc-41",
@@ -9590,8 +9596,11 @@
    "license": "CC BY-SA 4.0",
    "thumb": "thumbs/cc-41.jpg",
    "image_url": "https://upload.wikimedia.org/wikipedia/commons/1/11/Lisbon_falls_%E2%80%93_31x41cm_Oil_On_Paper_by_Kinga_Ogieglo.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
-   "content_id": "MY_F0399",
-   "cropped": true
+   "content_id": "MY_F1105",
+   "cropped": true,
+   "replaces": [
+    "MY_F0399"
+   ]
   },
   {
    "id": "cc-42",
@@ -9604,8 +9613,11 @@
    "license": "CC BY-SA 4.0",
    "thumb": "thumbs/cc-42.jpg",
    "image_url": "https://upload.wikimedia.org/wikipedia/commons/c/c9/Movement%2C_2012_4%27X4%27_%2COil_on_canvas.JPG?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
-   "content_id": "MY_F0534",
-   "cropped": true
+   "content_id": "MY_F1106",
+   "cropped": true,
+   "replaces": [
+    "MY_F0534"
+   ]
   },
   {
    "id": "cc-43",
