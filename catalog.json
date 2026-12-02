@@ -6156,8 +6156,11 @@
    "license": "Public domain",
    "thumb": "thumbs/wc-126.jpg",
    "image_url": "https://upload.wikimedia.org/wikipedia/commons/5/5b/Bierstadt_Albert_Sunset_in_the_Yosemite_Valley.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
-   "content_id": "MY_F0212",
-   "cropped": true
+   "content_id": "MY_F0905",
+   "cropped": true,
+   "replaces": [
+    "MY_F0212"
+   ]
   },
   {
    "id": "wc-128",
@@ -6170,8 +6173,11 @@
    "license": "Public domain",
    "thumb": "thumbs/wc-128.jpg",
    "image_url": "https://upload.wikimedia.org/wikipedia/commons/a/a0/Albert_Bierstadt_-_Niagara_Falls.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
-   "content_id": "MY_F0207",
-   "cropped": true
+   "content_id": "MY_F0906",
+   "cropped": true,
+   "replaces": [
+    "MY_F0207"
+   ]
   },
   {
    "id": "wc-130",
@@ -6184,8 +6190,11 @@
    "license": "Public domain",
    "thumb": "thumbs/wc-130.jpg",
    "image_url": "https://upload.wikimedia.org/wikipedia/commons/c/c3/Albert_Bierstadt_-_The_coming_storm.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
-   "content_id": "MY_F0192",
-   "cropped": true
+   "content_id": "MY_F0907",
+   "cropped": true,
+   "replaces": [
+    "MY_F0192"
+   ]
   },
   {
    "id": "wc-133",
@@ -6198,8 +6207,11 @@
    "license": "Public domain",
    "thumb": "thumbs/wc-133.jpg",
    "image_url": "https://upload.wikimedia.org/wikipedia/commons/3/31/Albert_Bierstadt_-_California_Spring_%281875%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
-   "content_id": "MY_F0197",
-   "cropped": true
+   "content_id": "MY_F0908",
+   "cropped": true,
+   "replaces": [
+    "MY_F0197"
+   ]
   },
   {
    "id": "wc-135",
@@ -6212,9 +6224,12 @@
    "license": "Public domain",
    "thumb": "thumbs/wc-135.jpg",
    "image_url": "https://upload.wikimedia.org/wikipedia/commons/b/b9/Bierstadt_-_Winterlicher_Lake_Tahoe.jpeg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
-   "content_id": "MY_F0218",
+   "content_id": "MY_F0909",
    "cropped": true,
-   "year_approx": true
+   "year_approx": true,
+   "replaces": [
+    "MY_F0218"
+   ]
   },
   {
    "id": "wc-136",
@@ -6227,8 +6242,11 @@
    "license": "Public domain",
    "thumb": "thumbs/wc-136.jpg",
    "image_url": "https://upload.wikimedia.org/wikipedia/commons/a/ab/Albert_Bierstadt_-_Emigrants_Crossing_the_Plains_%281867%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
-   "content_id": "MY_F0177",
-   "cropped": true
+   "content_id": "MY_F0910",
+   "cropped": true,
+   "replaces": [
+    "MY_F0177"
+   ]
   },
   {
    "id": "wc-143",
@@ -6241,8 +6259,11 @@
    "license": "Public domain",
    "thumb": "thumbs/wc-143.jpg",
    "image_url": "https://upload.wikimedia.org/wikipedia/commons/1/13/Albert_Bierstadt_-_Seal_Rock%2C_California.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
-   "content_id": "MY_F0180",
-   "cropped": true
+   "content_id": "MY_F0911",
+   "cropped": true,
+   "replaces": [
+    "MY_F0180"
+   ]
   },
   {
    "id": "wc-86",
