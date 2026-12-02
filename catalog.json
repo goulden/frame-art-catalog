@@ -9358,8 +9358,11 @@
    "license": "Public domain",
    "thumb": "thumbs/cc-19.jpg",
    "image_url": "https://upload.wikimedia.org/wikipedia/commons/2/26/Arthur_Dove_-_Sails.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
-   "content_id": "MY_F0484",
-   "cropped": true
+   "content_id": "MY_F1091",
+   "cropped": true,
+   "replaces": [
+    "MY_F0484"
+   ]
   },
   {
    "id": "cc-22",
@@ -9372,8 +9375,11 @@
    "license": "CC BY-SA 4.0",
    "thumb": "thumbs/cc-22.jpg",
    "image_url": "https://upload.wikimedia.org/wikipedia/commons/5/5e/Fear%2C_Natalia_Plachta_Fernandes.JPG?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
-   "content_id": "MY_F0392",
-   "cropped": true
+   "content_id": "MY_F1092",
+   "cropped": true,
+   "replaces": [
+    "MY_F0392"
+   ]
   },
   {
    "id": "cc-23",
@@ -9386,8 +9392,11 @@
    "license": "CC BY 4.0",
    "thumb": "thumbs/cc-23.jpg",
    "image_url": "https://upload.wikimedia.org/wikipedia/commons/f/f6/Foresto_Marianini%2C_Vele.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
-   "content_id": "MY_F0488",
-   "cropped": true
+   "content_id": "MY_F1093",
+   "cropped": true,
+   "replaces": [
+    "MY_F0488"
+   ]
   },
   {
    "id": "cc-24",
@@ -9400,8 +9409,11 @@
    "license": "CC BY-SA 4.0",
    "thumb": "thumbs/cc-24.jpg",
    "image_url": "https://upload.wikimedia.org/wikipedia/commons/9/9c/Garden_couture-_32x48cm_Oil_on_Paper_by_Kinga_Ogieglo.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
-   "content_id": "MY_F0410",
-   "cropped": true
+   "content_id": "MY_F1094",
+   "cropped": true,
+   "replaces": [
+    "MY_F0410"
+   ]
   },
   {
    "id": "cc-25",
@@ -9414,8 +9426,11 @@
    "license": "CC BY-SA 4.0",
    "thumb": "thumbs/cc-25.jpg",
    "image_url": "https://upload.wikimedia.org/wikipedia/commons/1/13/Gitano-_32x49cm_Oil_on_Paper_by_Kinga_Ogieglo.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
-   "content_id": "MY_F0493",
-   "cropped": true
+   "content_id": "MY_F1095",
+   "cropped": true,
+   "replaces": [
+    "MY_F0493"
+   ]
   },
   {
    "id": "cc-26",
@@ -9428,8 +9443,11 @@
    "license": "CC BY-SA 4.0",
    "thumb": "thumbs/cc-26.jpg",
    "image_url": "https://upload.wikimedia.org/wikipedia/commons/6/6b/Grand_tour_%E2%80%93_36x48cm_Oil_on_Paper_by_Kinga_Ogieglo.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
-   "content_id": "MY_F0431",
-   "cropped": true
+   "content_id": "MY_F1096",
+   "cropped": true,
+   "replaces": [
+    "MY_F0431"
+   ]
   },
   {
    "id": "cc-27",
@@ -9442,8 +9460,11 @@
    "license": "CC BY-SA 4.0",
    "thumb": "thumbs/cc-27.jpg",
    "image_url": "https://upload.wikimedia.org/wikipedia/commons/d/d5/Grimaldi%E2%80%93_30x42cm_Oil_On_Paper_by_Kinga_Ogieglo.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
-   "content_id": "MY_F0426",
-   "cropped": true
+   "content_id": "MY_F1097",
+   "cropped": true,
+   "replaces": [
+    "MY_F0426"
+   ]
   },
   {
    "id": "cc-28",
