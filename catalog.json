@@ -9715,8 +9715,11 @@
    "license": "CC BY-SA 4.0",
    "thumb": "thumbs/cc-49.jpg",
    "image_url": "https://upload.wikimedia.org/wikipedia/commons/a/a2/Roter_Bogen.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
-   "content_id": "MY_F0482",
-   "cropped": true
+   "content_id": "MY_F1112",
+   "cropped": true,
+   "replaces": [
+    "MY_F0482"
+   ]
   },
   {
    "id": "cc-51",
@@ -9729,8 +9732,11 @@
    "license": "CC BY-SA 4.0",
    "thumb": "thumbs/cc-51.jpg",
    "image_url": "https://upload.wikimedia.org/wikipedia/commons/3/3a/Summer_Hush_Butterfly_Cloud_9_x_12.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
-   "content_id": "MY_F0430",
-   "cropped": true
+   "content_id": "MY_F1113",
+   "cropped": true,
+   "replaces": [
+    "MY_F0430"
+   ]
   },
   {
    "id": "cc-52",
@@ -9743,8 +9749,11 @@
    "license": "CC BY-SA 4.0",
    "thumb": "thumbs/cc-52.jpg",
    "image_url": "https://upload.wikimedia.org/wikipedia/commons/9/98/Tableau_Confusion.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
-   "content_id": "MY_F0503",
-   "cropped": true
+   "content_id": "MY_F1114",
+   "cropped": true,
+   "replaces": [
+    "MY_F0503"
+   ]
   },
   {
    "id": "cc-54",
@@ -9757,8 +9766,11 @@
    "license": "CC BY-SA 3.0",
    "thumb": "thumbs/cc-54.jpg",
    "image_url": "https://upload.wikimedia.org/wikipedia/commons/3/39/The_Housing_Scheme_of_Maligawatta_19x24_inch_watercolor_1979_by_Segar.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
-   "content_id": "MY_F0469",
-   "cropped": true
+   "content_id": "MY_F1115",
+   "cropped": true,
+   "replaces": [
+    "MY_F0469"
+   ]
   },
   {
    "id": "cc-58",
@@ -9771,8 +9783,11 @@
    "license": "Public domain",
    "thumb": "thumbs/cc-58.jpg",
    "image_url": "https://upload.wikimedia.org/wikipedia/commons/d/d5/Untitled%2C_from_Ed_Clark%27s_%22Taos_series%22_%281981%29%3B_dry_pigment_on_paper.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
-   "content_id": "MY_F0537",
-   "cropped": true
+   "content_id": "MY_F1116",
+   "cropped": true,
+   "replaces": [
+    "MY_F0537"
+   ]
   },
   {
    "id": "cc-59",
@@ -9785,8 +9800,11 @@
    "license": "CC BY 3.0",
    "thumb": "thumbs/cc-59.jpg",
    "image_url": "https://upload.wikimedia.org/wikipedia/commons/5/5c/Velo_di_Maya%2C_grattage_su_tela%2C_opera_dell%27artista_Giovanni_Guida.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
-   "content_id": "MY_F0513",
-   "cropped": true
+   "content_id": "MY_F1117",
+   "cropped": true,
+   "replaces": [
+    "MY_F0513"
+   ]
   },
   {
    "id": "cc-60",
@@ -9799,8 +9817,11 @@
    "license": "CC BY-SA 4.0",
    "thumb": "thumbs/cc-60.jpg",
    "image_url": "https://upload.wikimedia.org/wikipedia/commons/7/73/Vytvarny_moment_2015b.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
-   "content_id": "MY_F0486",
-   "cropped": true
+   "content_id": "MY_F1118",
+   "cropped": true,
+   "replaces": [
+    "MY_F0486"
+   ]
   },
   {
    "id": "cc-61",
