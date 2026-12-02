@@ -11552,8 +11552,11 @@
    "license": "CC BY-SA 4.0",
    "thumb": "thumbs/cc-702.jpg",
    "image_url": "https://upload.wikimedia.org/wikipedia/commons/f/f6/Trastornos_de_cuarentena._Obra_de_Benjam%C3%ADn_Cruz.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
-   "content_id": "MY_F0523",
-   "cropped": true
+   "content_id": "MY_F1220",
+   "cropped": true,
+   "replaces": [
+    "MY_F0523"
+   ]
   },
   {
    "id": "cc-703",
@@ -11566,8 +11569,11 @@
    "license": "CC BY-SA 4.0",
    "thumb": "thumbs/cc-703.jpg",
    "image_url": "https://upload.wikimedia.org/wikipedia/commons/3/3e/Treessss.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
-   "content_id": "MY_F0501",
-   "cropped": true
+   "content_id": "MY_F1221",
+   "cropped": true,
+   "replaces": [
+    "MY_F0501"
+   ]
   },
   {
    "id": "cc-726",
@@ -11580,8 +11586,11 @@
    "license": "CC BY-SA 4.0",
    "thumb": "thumbs/cc-726.jpg",
    "image_url": "https://upload.wikimedia.org/wikipedia/commons/9/91/%D0%91%D0%B0%D0%BD%D0%B0%D0%BD%D0%BE%D0%B2%D1%8B%D0%B2%D0%B9_%D1%80%D0%B0%D0%B9.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
-   "content_id": "MY_F0412",
-   "cropped": true
+   "content_id": "MY_F1222",
+   "cropped": true,
+   "replaces": [
+    "MY_F0412"
+   ]
   },
   {
    "id": "cc-727",
@@ -11594,8 +11603,11 @@
    "license": "CC BY-SA 4.0",
    "thumb": "thumbs/cc-727.jpg",
    "image_url": "https://upload.wikimedia.org/wikipedia/commons/b/b7/%D0%92%D0%BE%D0%BB%D1%88%D0%B5%D0%B1%D0%BD%D0%B0%D1%8F_%D0%BA%D0%BB%D1%83%D0%BC%D0%B1%D0%B0.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
-   "content_id": "MY_F0428",
-   "cropped": true
+   "content_id": "MY_F1223",
+   "cropped": true,
+   "replaces": [
+    "MY_F0428"
+   ]
   },
   {
    "id": "cc-730",
