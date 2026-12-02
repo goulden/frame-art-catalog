@@ -9477,8 +9477,11 @@
    "license": "CC BY-SA 3.0",
    "thumb": "thumbs/cc-28.jpg",
    "image_url": "https://upload.wikimedia.org/wikipedia/commons/a/a2/Habitats_of_maligawatte_flats.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
-   "content_id": "MY_F0433",
-   "cropped": true
+   "content_id": "MY_F1098",
+   "cropped": true,
+   "replaces": [
+    "MY_F0433"
+   ]
   },
   {
    "id": "cc-29",
@@ -9491,8 +9494,11 @@
    "license": "Public domain",
    "thumb": "thumbs/cc-29.jpg",
    "image_url": "https://upload.wikimedia.org/wikipedia/commons/f/f8/Harmattan.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
-   "content_id": "MY_F0452",
-   "cropped": true
+   "content_id": "MY_F1099",
+   "cropped": true,
+   "replaces": [
+    "MY_F0452"
+   ]
   },
   {
    "id": "cc-30",
@@ -9505,8 +9511,11 @@
    "license": "CC BY-SA 4.0",
    "thumb": "thumbs/cc-30.jpg",
    "image_url": "https://upload.wikimedia.org/wikipedia/commons/0/00/Ir%C3%A9n_D%C3%A9nes_%E2%80%93_Figure_beneath_a_rainbow.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
-   "content_id": "MY_F0443",
-   "cropped": true
+   "content_id": "MY_F1100",
+   "cropped": true,
+   "replaces": [
+    "MY_F0443"
+   ]
   },
   {
    "id": "cc-31",
@@ -9519,8 +9528,11 @@
    "license": "CC BY-SA 4.0",
    "thumb": "thumbs/cc-31.jpg",
    "image_url": "https://upload.wikimedia.org/wikipedia/commons/a/a9/JMC_-_1970_-_1.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
-   "content_id": "MY_F0447",
-   "cropped": true
+   "content_id": "MY_F1101",
+   "cropped": true,
+   "replaces": [
+    "MY_F0447"
+   ]
   },
   {
    "id": "cc-32",
@@ -9533,8 +9545,11 @@
    "license": "CC BY-SA 4.0",
    "thumb": "thumbs/cc-32.jpg",
    "image_url": "https://upload.wikimedia.org/wikipedia/commons/2/2a/JMC_-_1970_-_3.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
-   "content_id": "MY_F0498",
-   "cropped": true
+   "content_id": "MY_F1102",
+   "cropped": true,
+   "replaces": [
+    "MY_F0498"
+   ]
   },
   {
    "id": "cc-39",
