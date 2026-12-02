@@ -11127,8 +11127,11 @@
    "license": "CC BY-SA 4.0",
    "thumb": "thumbs/cc-385.jpg",
    "image_url": "https://upload.wikimedia.org/wikipedia/commons/0/0d/Alexey_Akindinov._Electrician._2000.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
-   "content_id": "MY_F0491",
-   "cropped": true
+   "content_id": "MY_F1195",
+   "cropped": true,
+   "replaces": [
+    "MY_F0491"
+   ]
   },
   {
    "id": "cc-399",
@@ -11141,8 +11144,11 @@
    "license": "CC BY-SA 4.0",
    "thumb": "thumbs/cc-399.jpg",
    "image_url": "https://upload.wikimedia.org/wikipedia/commons/5/57/Aventureros.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
-   "content_id": "MY_F0394",
-   "cropped": true
+   "content_id": "MY_F1196",
+   "cropped": true,
+   "replaces": [
+    "MY_F0394"
+   ]
   },
   {
    "id": "cc-401",
@@ -11155,8 +11161,11 @@
    "license": "CC BY-SA 4.0",
    "thumb": "thumbs/cc-401.jpg",
    "image_url": "https://upload.wikimedia.org/wikipedia/commons/8/8a/Bataille_graphique.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
-   "content_id": "MY_F0502",
-   "cropped": true
+   "content_id": "MY_F1197",
+   "cropped": true,
+   "replaces": [
+    "MY_F0502"
+   ]
   },
   {
    "id": "cc-412",
@@ -11169,8 +11178,11 @@
    "license": "CC BY-SA 4.0",
    "thumb": "thumbs/cc-412.jpg",
    "image_url": "https://upload.wikimedia.org/wikipedia/commons/c/c8/California_Mon_Amour%2C_1988%2C_olej_na_p%C5%82%C3%B3tnie%2C_320x600cm%2C_autor_Zbigniew_Dowgia%C5%82%C5%82o.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
-   "content_id": "MY_F0520",
-   "cropped": true
+   "content_id": "MY_F1198",
+   "cropped": true,
+   "replaces": [
+    "MY_F0520"
+   ]
   },
   {
    "id": "cc-419",
@@ -11183,8 +11195,11 @@
    "license": "CC BY-SA 3.0",
    "thumb": "thumbs/cc-419.jpg",
    "image_url": "https://upload.wikimedia.org/wikipedia/commons/8/88/CD-HOMES-exp63_Alfio_Giuffrida-AG_Sinnwerke.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
-   "content_id": "MY_F0521",
-   "cropped": true
+   "content_id": "MY_F1199",
+   "cropped": true,
+   "replaces": [
+    "MY_F0521"
+   ]
   },
   {
    "id": "cc-436",
@@ -11197,8 +11212,11 @@
    "license": "CC BY-SA 4.0",
    "thumb": "thumbs/cc-436.jpg",
    "image_url": "https://upload.wikimedia.org/wikipedia/commons/4/45/Contradictions_hiding_clarity.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
-   "content_id": "MY_F0406",
-   "cropped": true
+   "content_id": "MY_F1200",
+   "cropped": true,
+   "replaces": [
+    "MY_F0406"
+   ]
   },
   {
    "id": "cc-449",
@@ -11211,8 +11229,11 @@
    "license": "CC BY-SA 4.0",
    "thumb": "thumbs/cc-449.jpg",
    "image_url": "https://upload.wikimedia.org/wikipedia/commons/a/a4/Desvelos_114x195cm._oleo%2C_acrilico%2C_collage_sobre_madera.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
-   "content_id": "MY_F0388",
-   "cropped": true
+   "content_id": "MY_F1201",
+   "cropped": true,
+   "replaces": [
+    "MY_F0388"
+   ]
   },
   {
    "id": "cc-476",
@@ -11225,8 +11246,11 @@
    "license": "CC BY-SA 4.0",
    "thumb": "thumbs/cc-476.jpg",
    "image_url": "https://upload.wikimedia.org/wikipedia/commons/4/4e/Fotos_das_obras_de_Lucia_Rosa_01.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
-   "content_id": "MY_F0424",
-   "cropped": true
+   "content_id": "MY_F1202",
+   "cropped": true,
+   "replaces": [
+    "MY_F0424"
+   ]
   },
   {
    "id": "cc-477",
@@ -11239,8 +11263,11 @@
    "license": "CC BY-SA 4.0",
    "thumb": "thumbs/cc-477.jpg",
    "image_url": "https://upload.wikimedia.org/wikipedia/commons/8/8f/Fotos_das_obras_de_Lucia_Rosa_04.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
-   "content_id": "MY_F0485",
-   "cropped": true
+   "content_id": "MY_F1203",
+   "cropped": true,
+   "replaces": [
+    "MY_F0485"
+   ]
   },
   {
    "id": "cc-506",
@@ -11253,8 +11280,11 @@
    "license": "CC BY-SA 4.0",
    "thumb": "thumbs/cc-506.jpg",
    "image_url": "https://upload.wikimedia.org/wikipedia/commons/1/10/Impression_London%2C_Thames_and_Parliament.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
-   "content_id": "MY_F0530",
-   "cropped": true
+   "content_id": "MY_F1204",
+   "cropped": true,
+   "replaces": [
+    "MY_F0530"
+   ]
   },
   {
    "id": "cc-510",
@@ -11267,8 +11297,11 @@
    "license": "CC BY-SA 4.0",
    "thumb": "thumbs/cc-510.jpg",
    "image_url": "https://upload.wikimedia.org/wikipedia/commons/8/86/Intervenci%C3%B3n_art%C3%ADstica_principal.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
-   "content_id": "MY_F0531",
-   "cropped": true
+   "content_id": "MY_F1205",
+   "cropped": true,
+   "replaces": [
+    "MY_F0531"
+   ]
   },
   {
    "id": "cc-540",
@@ -11281,8 +11314,11 @@
    "license": "CC BY-SA 4.0",
    "thumb": "thumbs/cc-540.jpg",
    "image_url": "https://upload.wikimedia.org/wikipedia/commons/8/88/LANE_72x90_ac_Frank_Graham_1973.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
-   "content_id": "MY_F0497",
-   "cropped": true
+   "content_id": "MY_F1206",
+   "cropped": true,
+   "replaces": [
+    "MY_F0497"
+   ]
   },
   {
    "id": "cc-547",
@@ -11295,8 +11331,11 @@
    "license": "Public domain",
    "thumb": "thumbs/cc-547.jpg",
    "image_url": "https://upload.wikimedia.org/wikipedia/commons/4/48/Leon_Chwistek_-_Portret_Tytusa_Czy%C5%BCewskiego.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
-   "content_id": "MY_F0496",
-   "cropped": true
+   "content_id": "MY_F1207",
+   "cropped": true,
+   "replaces": [
+    "MY_F0496"
+   ]
   },
   {
    "id": "cc-576",
@@ -11309,8 +11348,11 @@
    "license": "CC BY-SA 4.0",
    "thumb": "thumbs/cc-576.jpg",
    "image_url": "https://upload.wikimedia.org/wikipedia/commons/f/fb/Miesz%28k%29aj%C4%85c_%28w%29_przesz%C5%82o%C5%9Bci_-_grupa_majstr%C3%B3w.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
-   "content_id": "MY_F0528",
-   "cropped": true
+   "content_id": "MY_F1208",
+   "cropped": true,
+   "replaces": [
+    "MY_F0528"
+   ]
   },
   {
    "id": "cc-577",
@@ -11323,8 +11365,11 @@
    "license": "CC BY-SA 4.0",
    "thumb": "thumbs/cc-577.jpg",
    "image_url": "https://upload.wikimedia.org/wikipedia/commons/1/1b/Miesz%28k%29aj%C4%85c_%28w%29_przesz%C5%82o%C5%9Bci_-_panowie.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
-   "content_id": "MY_F0453",
-   "cropped": true
+   "content_id": "MY_F1209",
+   "cropped": true,
+   "replaces": [
+    "MY_F0453"
+   ]
   },
   {
    "id": "cc-590",
