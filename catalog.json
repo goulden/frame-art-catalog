@@ -13189,9 +13189,12 @@
    "license": "CC0",
    "thumb": "thumbs/si-1983.95.184.jpg",
    "image_url": "https://ids.si.edu/ids/download?id=SAAM-1983.95.184_2.jpg",
-   "content_id": "MY_F0722",
+   "content_id": "MY_F1312",
    "set": "fig",
-   "cropped": true
+   "cropped": true,
+   "replaces": [
+    "MY_F0722"
+   ]
   },
   {
    "id": "si-1965.18.52",
@@ -13204,9 +13207,12 @@
    "license": "CC0",
    "thumb": "thumbs/si-1965.18.52.jpg",
    "image_url": "https://ids.si.edu/ids/download?id=SAAM-1965.18.52_1.jpg",
-   "content_id": "MY_F0606",
+   "content_id": "MY_F1313",
    "set": "fig",
-   "cropped": true
+   "cropped": true,
+   "replaces": [
+    "MY_F0606"
+   ]
   },
   {
    "id": "si-1983.83.240",
@@ -13219,9 +13225,12 @@
    "license": "CC0",
    "thumb": "thumbs/si-1983.83.240.jpg",
    "image_url": "https://ids.si.edu/ids/download?id=SAAM-1983.83.240_1.jpg",
-   "content_id": "MY_F0600",
+   "content_id": "MY_F1314",
    "set": "fig",
-   "cropped": true
+   "cropped": true,
+   "replaces": [
+    "MY_F0600"
+   ]
   },
   {
    "id": "si-1983.83.282",
@@ -13234,9 +13243,12 @@
    "license": "CC0",
    "thumb": "thumbs/si-1983.83.282.jpg",
    "image_url": "https://ids.si.edu/ids/download?id=SAAM-1983.83.282_1.jpg",
-   "content_id": "MY_F0628",
+   "content_id": "MY_F1315",
    "set": "fig",
-   "cropped": true
+   "cropped": true,
+   "replaces": [
+    "MY_F0628"
+   ]
   },
   {
    "id": "si-1983.90.86",
@@ -13249,9 +13261,12 @@
    "license": "CC0",
    "thumb": "thumbs/si-1983.90.86.jpg",
    "image_url": "https://ids.si.edu/ids/download?id=SAAM-1983.90.86_1.jpg",
-   "content_id": "MY_F0604",
+   "content_id": "MY_F1316",
    "set": "fig",
-   "cropped": true
+   "cropped": true,
+   "replaces": [
+    "MY_F0604"
+   ]
   },
   {
    "id": "si-1964.1.69",
@@ -13264,9 +13279,12 @@
    "license": "CC0",
    "thumb": "thumbs/si-1964.1.69.jpg",
    "image_url": "https://ids.si.edu/ids/download?id=SAAM-1964.1.69_1.jpg",
-   "content_id": "MY_F0591",
+   "content_id": "MY_F1317",
    "set": "fig",
-   "cropped": true
+   "cropped": true,
+   "replaces": [
+    "MY_F0591"
+   ]
   },
   {
    "id": "si-1983.83.184",
@@ -13279,9 +13297,12 @@
    "license": "CC0",
    "thumb": "thumbs/si-1983.83.184.jpg",
    "image_url": "https://ids.si.edu/ids/download?id=SAAM-1983.83.184_1.jpg",
-   "content_id": "MY_F0612",
+   "content_id": "MY_F1318",
    "set": "fig",
-   "cropped": true
+   "cropped": true,
+   "replaces": [
+    "MY_F0612"
+   ]
   },
   {
    "id": "nga-66",
@@ -13294,9 +13315,12 @@
    "license": "CC0 (National Gallery of Art Open Access)",
    "thumb": "thumbs/nga-66.jpg",
    "image_url": "https://api.nga.gov/iiif/e394bc24-b1d8-4358-92c1-0d78480b5473/full/!3840,3840/0/default.jpg",
-   "content_id": "MY_F0763",
+   "content_id": "MY_F1319",
    "set": "fig",
-   "cropped": true
+   "cropped": true,
+   "replaces": [
+    "MY_F0763"
+   ]
   },
   {
    "id": "nga-96",
@@ -13309,9 +13333,12 @@
    "license": "CC0 (National Gallery of Art Open Access)",
    "thumb": "thumbs/nga-96.jpg",
    "image_url": "https://api.nga.gov/iiif/8abd9a6d-3b2f-4c4f-8afd-6dc55fb69834/full/!3840,3840/0/default.jpg",
-   "content_id": "MY_F0687",
+   "content_id": "MY_F1320",
    "set": "fig",
-   "cropped": true
+   "cropped": true,
+   "replaces": [
+    "MY_F0687"
+   ]
   },
   {
    "id": "nga-1146",
@@ -13324,9 +13351,12 @@
    "license": "CC0 (National Gallery of Art Open Access)",
    "thumb": "thumbs/nga-1146.jpg",
    "image_url": "https://api.nga.gov/iiif/f43020bc-c6cb-4225-9808-f95d854f5025/full/!3840,3840/0/default.jpg",
-   "content_id": "MY_F0681",
+   "content_id": "MY_F1321",
    "set": "fig",
-   "cropped": true
+   "cropped": true,
+   "replaces": [
+    "MY_F0681"
+   ]
   },
   {
    "id": "nga-1182",
@@ -13339,9 +13369,12 @@
    "license": "CC0 (National Gallery of Art Open Access)",
    "thumb": "thumbs/nga-1182.jpg",
    "image_url": "https://api.nga.gov/iiif/ae16bf56-a60b-496a-8a33-e6f76895ed2e/full/!3840,3840/0/default.jpg",
-   "content_id": "MY_F0699",
+   "content_id": "MY_F1322",
    "set": "fig",
-   "cropped": true
+   "cropped": true,
+   "replaces": [
+    "MY_F0699"
+   ]
   },
   {
    "id": "nga-1188",
@@ -13354,9 +13387,12 @@
    "license": "CC0 (National Gallery of Art Open Access)",
    "thumb": "thumbs/nga-1188.jpg",
    "image_url": "https://api.nga.gov/iiif/da90a6d9-9c5d-48aa-ab75-358d949e9978/full/!3840,3840/0/default.jpg",
-   "content_id": "MY_F0765",
+   "content_id": "MY_F1323",
    "set": "fig",
-   "cropped": true
+   "cropped": true,
+   "replaces": [
+    "MY_F0765"
+   ]
   },
   {
    "id": "nga-1220",
@@ -13369,9 +13405,12 @@
    "license": "CC0 (National Gallery of Art Open Access)",
    "thumb": "thumbs/nga-1220.jpg",
    "image_url": "https://api.nga.gov/iiif/0dd57cd1-91db-4e04-a709-6fb236d266d1/full/!3840,3840/0/default.jpg",
-   "content_id": "MY_F0745",
+   "content_id": "MY_F1324",
    "set": "fig",
-   "cropped": true
+   "cropped": true,
+   "replaces": [
+    "MY_F0745"
+   ]
   },
   {
    "id": "nga-30228",
@@ -13384,9 +13423,12 @@
    "license": "CC0 (National Gallery of Art Open Access)",
    "thumb": "thumbs/nga-30228.jpg",
    "image_url": "https://api.nga.gov/iiif/406b5d56-d196-4bb0-b2e0-5a2f6fd52d0a/full/!3840,3840/0/default.jpg",
-   "content_id": "MY_F0657",
+   "content_id": "MY_F1325",
    "set": "fig",
-   "cropped": true
+   "cropped": true,
+   "replaces": [
+    "MY_F0657"
+   ]
   },
   {
    "id": "nga-32586",
@@ -13399,9 +13441,12 @@
    "license": "CC0 (National Gallery of Art Open Access)",
    "thumb": "thumbs/nga-32586.jpg",
    "image_url": "https://api.nga.gov/iiif/8a881b40-973c-4b5a-b2aa-a608edab082a/full/!3840,3840/0/default.jpg",
-   "content_id": "MY_F0707",
+   "content_id": "MY_F1326",
    "set": "fig",
-   "cropped": true
+   "cropped": true,
+   "replaces": [
+    "MY_F0707"
+   ]
   },
   {
    "id": "nga-32587",
